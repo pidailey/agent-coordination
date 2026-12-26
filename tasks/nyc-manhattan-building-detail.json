@@ -1,7 +1,7 @@
 {
   "id": "nyc-manhattan-building-detail",
-  "revision": 2,
-  "status": "claimed",
+  "revision": 3,
+  "status": "ready_for_review",
   "owner": "secondary",
   "authorization": "Owner explicitly stopped the standalone 12-roof task and authorized one comprehensive, checkpointed offline Manhattan building-detail assignment including that scope. Primary owns runtime/render/visual QA; secondary owns this offline dataset and tools only. No spending, private data, credentials, new dependencies or deployment.",
   "goal": "Create an actual full-Manhattan building-detail offline pipeline and compact assets, not another tiny study. First expand support-qualified historic roofs by up to 12 nearby buildings under the previously approved bounds and gates. Then enumerate every canonical tile/building part; join verified public NYC data; generate deterministic footprint/height-constrained, plausibly detailed facade/window/roof recipes and LOD geometry with measured versus procedural/fallback/unknown labels. Validate full-area coverage, sources, geometry, sizes and reproducibility. Resumable checkpoints in one assignment; never invent exact current architecture or declare partial work finished.",
@@ -15,116 +15,115 @@
     "docs/nyc-manhattan-building-detail.md"
   ],
   "branch": "coord/nyc-manhattan-building-detail/18980310-86dd-4095-bc55-c97f8edcc082",
-  "lease": {
-    "holder": "secondary",
-    "claimId": "18980310-86dd-4095-bc55-c97f8edcc082",
-    "claimedAt": "2026-12-26T19:43:03Z",
-    "lastRenewedAt": "2026-12-26T19:43:03Z",
-    "expiresAt": "2026-12-26T20:38:03Z"
-  },
+  "lease": null,
   "checks": [
     {
       "name": "Pinned immutable map manifest and row packs A",
-      "status": "pending",
-      "summary": "public/nyc-data/manifest.json 356b74e0b7354d2ed1a96736c9e6e8c1c09afce2; public/nyc-data/row-+00-00.bin 6653551e286d05c23701e7d10e34b76365eeba45; public/nyc-data/row-+01-00.bin 5b706545379039e5fb7e0a65c103a0d5a9c442e9; public/nyc-data/row-+01-01.bin a66b1572b81f27d7181124c364720294fcd810fd."
+      "status": "passed",
+      "summary": "public/nyc-data/manifest.json 356b74e0b7354d2ed1a96736c9e6e8c1c09afce2; public/nyc-data/row-+00-00.bin 6653551e286d05c23701e7d10e34b76365eeba45; public/nyc-data/row-+01-00.bin 5b706545379039e5fb7e0a65c103a0d5a9c442e9; public/nyc-data/row-+01-01.bin a66b1572b81f27d7181124c364720294fcd810fd. Exact pins verified."
     },
     {
       "name": "Pinned immutable map row packs B",
-      "status": "pending",
-      "summary": "public/nyc-data/row-+02-00.bin 7dc73919bd2dcc1c8ad24c37713383cff0d8b375; public/nyc-data/row-+03-00.bin b5999cd0db6752e2ecdc45ad19b04fff858517a8; public/nyc-data/row--01-00.bin 42841916b9a6dd487bdda14ed5859f51c770a057; public/nyc-data/row--01-01.bin 573492f123695c2c300d6e78793442ecee62cbfa."
+      "status": "passed",
+      "summary": "public/nyc-data/row-+02-00.bin 7dc73919bd2dcc1c8ad24c37713383cff0d8b375; public/nyc-data/row-+03-00.bin b5999cd0db6752e2ecdc45ad19b04fff858517a8; public/nyc-data/row--01-00.bin 42841916b9a6dd487bdda14ed5859f51c770a057; public/nyc-data/row--01-01.bin 573492f123695c2c300d6e78793442ecee62cbfa. Exact pins verified."
     },
     {
       "name": "Pinned immutable map row packs C",
-      "status": "pending",
-      "summary": "public/nyc-data/row--02-00.bin 99b4883856ea427c9216dbb4f109b530d4342729; public/nyc-data/row--02-01.bin 2e75ae7325335e3211de9e559c89beec934f2353; public/nyc-data/row--03-00.bin a3926de0e755632f36ba4452714526ae78f3344a; public/nyc-data/row--03-01.bin 9d8c2c91745db3439ac7e46e48c48b2a194c2150."
+      "status": "passed",
+      "summary": "public/nyc-data/row--02-00.bin 99b4883856ea427c9216dbb4f109b530d4342729; public/nyc-data/row--02-01.bin 2e75ae7325335e3211de9e559c89beec934f2353; public/nyc-data/row--03-00.bin a3926de0e755632f36ba4452714526ae78f3344a; public/nyc-data/row--03-01.bin 9d8c2c91745db3439ac7e46e48c48b2a194c2150. Exact pins verified."
     },
     {
       "name": "Pinned immutable map row packs D",
-      "status": "pending",
-      "summary": "public/nyc-data/row--04-00.bin 3320bf7bba883daff1cc02fa273c8fb014aebb36; public/nyc-data/row--05-00.bin a829111b810e704bd91a49c5700d71f7585455b2; public/nyc-data/row--06-00.bin 0d6755a9e61546c5685fb0c8f2334631afa7b734; public/nyc-data/row--07-00.bin e5770d1d36aa227f34ffc0c5041b3b6d6fd9e6e2."
+      "status": "passed",
+      "summary": "public/nyc-data/row--04-00.bin 3320bf7bba883daff1cc02fa273c8fb014aebb36; public/nyc-data/row--05-00.bin a829111b810e704bd91a49c5700d71f7585455b2; public/nyc-data/row--06-00.bin 0d6755a9e61546c5685fb0c8f2334631afa7b734; public/nyc-data/row--07-00.bin e5770d1d36aa227f34ffc0c5041b3b6d6fd9e6e2. Exact pins verified."
     },
     {
       "name": "Pinned measurement input code",
-      "status": "pending",
-      "summary": "scripts/nyc-roof-study/sample.py a23a5ef833c0361ac1c364aea15c3477e0313051; scripts/nyc-roof-study/mesh.py 32ba89c8902a0dade2ccc1d6a4c50afa7cf90e4b; scripts/nyc-roof-study/mesh-preview.json 3a64a0829feb488fcedda5fb2c79572ff88000c0; scripts/nyc-roof-study/export_runtime_patch.py e9c6e41788241f2e15b572d657ac1ebe99dc147a."
+      "status": "passed",
+      "summary": "scripts/nyc-roof-study/sample.py a23a5ef833c0361ac1c364aea15c3477e0313051; scripts/nyc-roof-study/mesh.py 32ba89c8902a0dade2ccc1d6a4c50afa7cf90e4b; scripts/nyc-roof-study/mesh-preview.json 3a64a0829feb488fcedda5fb2c79572ff88000c0; scripts/nyc-roof-study/export_runtime_patch.py e9c6e41788241f2e15b572d657ac1ebe99dc147a. Exact pins verified."
     },
     {
       "name": "Pinned accepted roof and typology inputs",
-      "status": "pending",
-      "summary": "scripts/nyc-roof-study/roof-runtime-patch-preview.json 42efe6e94f88744ac2c95e2b54aad9657a2143c5; scripts/nyc-typology-study/typology-preview.json 056908fa84cbb26094abe82cc856a755d0592c04; scripts/nyc-typology-study/study.py 506c1d74b3d8f4456e427d0a44db21ea07519c99; docs/nyc-facade-typology.md 22c1804d07c73e4bd910291c8542a4f05ea60fd0. Reuse class mapping only, not its prior input reader."
+      "status": "passed",
+      "summary": "scripts/nyc-roof-study/roof-runtime-patch-preview.json 42efe6e94f88744ac2c95e2b54aad9657a2143c5; scripts/nyc-typology-study/typology-preview.json 056908fa84cbb26094abe82cc856a755d0592c04; scripts/nyc-typology-study/study.py 506c1d74b3d8f4456e427d0a44db21ea07519c99; docs/nyc-facade-typology.md 22c1804d07c73e4bd910291c8542a4f05ea60fd0. Reuse class mapping only, not its prior input reader. Exact pins"
     },
     {
       "name": "Pinned source documentation",
-      "status": "pending",
-      "summary": "docs/nyc-roof-data.md fe99c9bd34f1923ce0657b989d74fb0381dd08b3; docs/nyc-roof-mesh-prototype.md 14843f6746090c29c9e7e082f5a554d101968cc3; docs/nyc-roof-runtime-patch.md 5feb4d4a87488cb3db6b912b065155428a1a8775. Preserve source metadata, CRS, uncertainty and prior strict gates."
+      "status": "passed",
+      "summary": "docs/nyc-roof-data.md fe99c9bd34f1923ce0657b989d74fb0381dd08b3; docs/nyc-roof-mesh-prototype.md 14843f6746090c29c9e7e082f5a554d101968cc3; docs/nyc-roof-runtime-patch.md 5feb4d4a87488cb3db6b912b065155428a1a8775. Preserve source metadata, CRS, uncertainty and prior strict gates. Exact pins verified."
     },
     {
       "name": "Pinned offline regression tests",
-      "status": "pending",
-      "summary": "scripts/nyc-roof-study/test_sample.py ed66ca16014375f1f05e2b2554c978d6d4488a49; scripts/nyc-roof-study/test_mesh.py a091c3d94e3bc80971681f97e86effa2d4b83aac; scripts/nyc-roof-study/test_runtime_patch.py 6b0d6ae640d6d645248f59150ee00371266f92d6. Verify exact hashes; no unlisted source reads or runtime paths. Use existing offline implementations only."
+      "status": "passed",
+      "summary": "scripts/nyc-roof-study/test_sample.py ed66ca16014375f1f05e2b2554c978d6d4488a49; scripts/nyc-roof-study/test_mesh.py a091c3d94e3bc80971681f97e86effa2d4b83aac; scripts/nyc-roof-study/test_runtime_patch.py 6b0d6ae640d6d645248f59150ee00371266f92d6. Verify exact hashes; no unlisted source reads or runtime paths. Use existing offline implementations only. Exact pins verified."
     },
     {
       "name": "M1 prior roof expansion source limits",
-      "status": "pending",
-      "summary": "NOAA 9306 COPC 20170504_980205.copc.laz ETag b5724365e1c0e084ece1ccbba90f6fe4-8; EPSG:6347 E[583653,583903), N[4509634,4509884). Reuse cached bytes: ≤11 prior ranges 11,742,006B, ≤1 HEAD, ≤1 prior 143-record NYC 5zhs-2jue GeoJSON 98,704B. Total ≤12,000,000B/13 requests, no retries/new area; if unavailable report blocked, never invent results."
+      "status": "passed",
+      "summary": "Same pinned NOAA entity, exact 11 ranges 11,742,006 B (no HEAD/retry/new area); one official 98,704 B GeoJSON. Total M1 11,840,710 B/12 requests. Cached exact hashes reused for both offline generations; decoded 774706, strict half-open 774669."
     },
     {
       "name": "M1 exact source provenance",
-      "status": "pending",
-      "summary": "Prior footprint SHA256 f2adfa43b568f1728f6dd4e63a8ba2dd8c7c6941ab37e07a822852a976bfa4c7; pack SHA256 2ed5ad348c67aee7fde41b10a3d905e2afe35ade3153b169e47c3e482173e46b; tile7,4 offset16757 len28997 SHA256 20ab9d9840bb7c92f3ab39b1aa4575b212bfc50a7c23922262e0497a0302a4a8. No changed source identity. Keep strict reuse of historic data only."
+      "status": "passed",
+      "summary": "Exact footprint SHA f2adfa43b568f1728f6dd4e63a8ba2dd8c7c6941ab37e07a822852a976bfa4c7 and pack/member hashes matched; 143 records. Header source EPSG6347/5703 verified, source-to-scene transformation unchanged. Prior 3 regenerated identically."
     },
     {
       "name": "M1 prior up-to-12 measured expansion",
-      "status": "pending",
-      "summary": "Choose ≤12 nearest eligible unique single-building records from approved typology, exclude BINs 1011753/1011855/1011862, year ≤2017, exact BIN/DOITT/tuple, nonapproximate, ground/base consistency, no mansion/approach or footprint overlap. Preserve inset ≥2.75m and prior ≥6-point/plane/step/ground gates. Record each candidate+rejection; zero qualified is truthful, not fabricated roofs."
+      "status": "passed",
+      "summary": "12 nearest eligible sample candidates evaluated; 10 rejected by prior footprint/inset/history gate; 1011747 had 226 eligible/10 coherent/0 plane cells, 1011744 1149/13/0. Zero additional qualified. Explicit unknowns; old three unchanged. No invented triangles."
     },
     {
       "name": "M1 validated cap partition and datum",
-      "status": "pending",
-      "summary": "Historical 2m measured triangles and original NAVD88 Y; fallback only unmeasured original cap remainder with holes, never an overlay. Source/scene CRS verified, finite upward nondegenerate, no bridges, containment, overlap ≤1e-8m² and tolerance max(1e-5m²,1e-7×footprint) area conserved. Regression test prior 3 unchanged. M1 checkpoint first, before broad generation."
+      "status": "passed",
+      "summary": "M1 checkpoint 56565a65e29f67c25501f07e7339cf81cb673f8e; existing 3 mesh+cap replay byte-identical, 26 prior +4 M1 tests pass incl synthetic valid hole/cap partition. No new accepted surfaces; half-open source bounds, original NAVD88 and fallback retained."
     },
     {
       "name": "M2 full map inventory and consistency",
-      "status": "pending",
-      "summary": "Enumerate all 334 canonical tiles, 15 row packs/3,688,027B, 45,168 mapped parts (source 45,169, investigate/report discrepancy, do not invent). Verify every pack size/hash, tile gzip bounds/counts, tuple hash, unique part key/BIN duplicates, approx flags, height/base unknowns, footprint validity and per-tile/city counters. Record full area coverage and exact exclusions."
+      "status": "passed",
+      "summary": "334 canonical tiles, all 15 packs/3,688,027 B, 45168 parts, 45167 unique BINs. Source-only 1078248 &1088425, duplicate mapped 1011845 (2 parts), no map-only IDs. Accounts for 45169 source count. 45161 valid footprint, 7 invalid, 8 touching parcel -> unchanged fallback."
     },
     {
       "name": "M2 official metadata source budget",
-      "status": "pending",
-      "summary": "Official NYC OTI 5zhs-2jue footprints and NYC DCP PLUTO 64uk-42ks only, verified schemas/projection stable paging and exact source/version/response hashes. Match existing IDs, bounded Manhattan BIN/BBL filters; never query owner/address/tenant/photos/tax details. Metadata ≤30MB/40 GETs entire assignment incl initial GeoJSON; cache, no retry loops, no new credentials or paid providers."
+      "status": "passed",
+      "summary": "33 metadata GETs incl M1; 27,274,362 decoded B incl interrupted sandbox recovery, below 40/30MB. Exact retained 16 projected official pages with hashes, last modified Dec21 OTI/Nov23 DCP 26v3, stable paging; 45169 footprint and 42550 PLUTO rows. Lost first 16 pages counted, no further fetch."
     },
     {
       "name": "M2 conservative metadata association",
-      "status": "pending",
-      "summary": "Match exact unique BIN/DOITT/BBL and year/status, equal base vs MapPLUTO BBL, single building lot, known administrative use/class/version and actual official height if consistent. Multi/duplicate/unknown/conflict remains generic unknown. Quantify source age/missing counts by tile and reject mismatches; never infer occupancy, storefront, current materials or surveyed windows."
+      "status": "passed",
+      "summary": "33182 unique single-building admin matches, 11986 explicitly unknown (reason per part/tile). 45049 official dimension matches, 76 estimate, 43 unknown. Exact class/land use/BBL/year/status/identity, official 26v3 dictionary; no current-use claims or owner/address/tenant fields."
     },
     {
       "name": "M3 actual whole-area detail asset output",
-      "status": "pending",
-      "summary": "For every eligible mapped part output compact deterministic footprint/height-constrained facade/window bay/scale/roof detail recipes and reusable LOD geometry suitable for later rendering. Respect footprint/road/fictional parcel; plausible, not surveyed detail. No invented stores, protected imagery or duplicate full geometry; each part accepted or explicit fallback."
+      "status": "passed",
+      "summary": "All 45168 parts indexed in 334 independently gzip-decodable tile sidecars across 15 packs: 44875 detailed procedural, 278 plain, 15 unchanged fallback. Reusable material-slot planar templates and actual bounded edge/height 3 LOD generation; no footprint/parcel expansion or overlay."
     },
     {
       "name": "M3 measured versus plausible provenance",
-      "status": "pending",
-      "summary": "Separate historical measured geometry, official dimensions/administrative class, procedural façade/roof/window recipes, original flat fallback and unknown in schema and coverage counts. Cite actual rights/source URLs/dates/CRS/units/vertical datum; no claim of CC0 for NYC data, ground truth current use/materials or photorealism. Alias by stable tile/part key and exact tuple fingerprint."
+      "status": "passed",
+      "summary": "Separate 3 prior historical roof patch refs (same tuple hashes), 45150 original flat caps, 15 unchanged fallback. Source/use/dimension/age flags distinct from procedural facade recipes per part. Public NYC/NOAA rights/CRS/datum and source age documented, no photorealism/current facade claims."
     },
     {
       "name": "M4 optional additional historic roof windows",
-      "status": "pending",
-      "summary": "After M1, reuse bounded COPC method for selected high-value windows, no full raw survey downloads. Record source identity, bytes/ranges, transform/support and partition checks for each. Whole task ≤40MB/45 ranges including M1, no new deps/accounts; stop at limit, label remaining roofs approximate. Never force measured geometry everywhere."
+      "status": "passed",
+      "summary": "Optional additional historic windows deliberately not sampled after M1's zero qualified; remaining roofs explicitly retain original approximate caps. Total NOAA remains 11 ranges/11,742,006 B, within 45/40MB; no extra source or manufactured measured geometry."
     },
     {
       "name": "M5 deterministic bounded streaming and tests",
-      "status": "pending",
-      "summary": "Per-tile sidecars/coverage manifest, ≤10MB aggregate compressed, ≤128KB generic compressed tile, bounded measured meshes separately; no raw point clouds or giant duplicate assets. Two byte-identical offline generations, per-part/tile sums, exact input/identity, invalid/duplicate/unknown/fallback/winding/holes/overlap/finite/partition tests, decode and size checks. No browser/FPS claim."
+      "status": "passed",
+      "summary": "42 tests passed (26 prior +4 M1+12 pipeline); two independent batch layouts produced identical 15 packs/coverage manifest/templates, full readback all parts/join/recipe/pins. 3,604,621 B generic, largest 52,202 B, entire offline data 5,288,620 B <10MB. Manifest SHA256 76fd3739187d1e20114ce0b4b3e5c3acb3f68cb592e674b22ba2673ba3654781."
     },
     {
       "name": "Resumable one-task checkpoints and scope",
-      "status": "pending",
-      "summary": "One assignment: record milestones, exact hashes, completed tile IDs/counts and cumulative source bytes/reads in bounded checkpoints. Revalidate actual lease before writes; stop on expiry/conflict/limits, blocked if needed; never report partial as finished. Allowed new offline paths only, no runtime/render/QA/main/deploy. Disjoint advance only with every pin unchanged."
+      "status": "passed",
+      "summary": "Verified M1 checkpoint plus final complete M5. Exact 46 allowed additions, 998 base leaves unchanged, sole-parent ancestry via M1; current main d449314baecb10f15cae6e328fa79c98794c5f82 advance disjoint 11 paths, all 30 read pins unchanged. Staged diff check passed. No runtime, deploy or main writes."
     }
   ],
-  "result": null,
-  "note": "One comprehensive assignment replaces the stopped standalone roof scope. First milestone preserves its exact intent; full-area reusable offline outputs are required thereafter. Existing primary runtime release has disjoint paths. No new dependencies, costs or uncontrolled raw downloads.",
-  "updatedAt": "2026-12-26T19:43:03Z"
+  "result": {
+    "summary": "Complete offline Manhattan building-detail pipeline. All 334 tiles and 45,168 parts; 33,182 strict official use matches and 11,986 unknown. 44,875 procedural detail, 278 plain, 15 unchanged fallback; three previous measured roofs preserved, none of 12 additional passed historical support. 15 compressed sidecar packs (3.60MB, max tile 52KB), retained projected source/evidence, templates and resumable checkpoints; 42 tests passed, two independently generated byte-identical outputs, all part fingerprints/coverage checked. No runtime/deploy edits; primary owns renderer integration and visual QA.",
+    "commitSha": "f4cccb80bb5489d5388c553b2f2f3a0b9e65c436",
+    "patchRef": null,
+    "mergeSha": null
+  },
+  "note": "M1 and M5 checkpoints committed on unique task branch. Source budgets include recovery. Current target main advanced only on 11 disjoint paths; all 30 pinned read dependencies unchanged; exact original-base ancestry retained. Primary must independently verify integration and tests.",
+  "updatedAt": "2026-12-26T20:23:09Z"
 }
