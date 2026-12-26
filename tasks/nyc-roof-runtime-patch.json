@@ -1,7 +1,7 @@
 {
   "id": "nyc-roof-runtime-patch",
-  "revision": 1,
-  "status": "queued",
+  "revision": 2,
+  "status": "claimed",
   "owner": "secondary",
   "authorization": "Owner authorized ongoing parallel public game work; secondary handles actual roof geometry and primary rendering. Offline exporter only, shared QUALITY.md applies.",
   "goal": "Create deterministic compact offline runtime-ready roof patch for the three accepted matched Manhattan buildings. Preserve original supported 2m roof faces, triangulate only uncovered existing flat cap fallback (not overlay), correct coordinate/datum and exact geometry fingerprints. No fetching new data, runtime edits, fake modern roof, or production changes.",
@@ -15,8 +15,14 @@
     "scripts/nyc-roof-study/roof-runtime-patch-preview.json",
     "docs/nyc-roof-runtime-patch.md"
   ],
-  "branch": null,
-  "lease": null,
+  "branch": "coord/nyc-roof-runtime-patch/d2ec8fb0-9a66-4d5e-ae20-f1579adb30cb",
+  "lease": {
+    "holder": "secondary",
+    "claimId": "d2ec8fb0-9a66-4d5e-ae20-f1579adb30cb",
+    "claimedAt": "2026-12-26T18:42:43Z",
+    "lastRenewedAt": "2026-12-26T18:42:43Z",
+    "expiresAt": "2026-12-26T19:37:43Z"
+  },
   "checks": [
     {
       "name": "Pin exact tile and preview",
@@ -36,12 +42,12 @@
     {
       "name": "Geometry validity and coverage",
       "status": "pending",
-      "summary": "Footprint minus union measured XY triangles; constrained triangulate only remainder, preserve holes. Zero positive-area overlap across/in each set; area conservation max(1e-5m\u00b2,1e-7*footprint area), finite upward nondegenerate, no unsupported bridging, no parcel or collision change."
+      "summary": "Footprint minus union measured XY triangles; constrained triangulate only remainder, preserve holes. Zero positive-area overlap across/in each set; area conservation max(1e-5m²,1e-7*footprint area), finite upward nondegenerate, no unsupported bridging, no parcel or collision change."
     },
     {
       "name": "Bounded deterministic output and tests",
       "status": "pending",
-      "summary": "\u226480KB compact JSON, byte-identical two executions, no external network/runtime deps. Test mismatch tile/BIN/duplicate/missing/changed tuple, hole crossing, nonfinite/degenerate/overlap/unsupported faces, output drift; report hashes, vertices/triangles, areas and mesh regressions."
+      "summary": "≤80KB compact JSON, byte-identical two executions, no external network/runtime deps. Test mismatch tile/BIN/duplicate/missing/changed tuple, hole crossing, nonfinite/degenerate/overlap/unsupported faces, output drift; report hashes, vertices/triangles, areas and mesh regressions."
     },
     {
       "name": "Shared quality and scope",
@@ -51,5 +57,5 @@
   ],
   "result": null,
   "note": "Offline prototype integration preparation only; primary owns later renderer loader and visual QA. No deployment.",
-  "updatedAt": "2026-12-26T18:28:22Z"
+  "updatedAt": "2026-12-26T18:42:43Z"
 }
