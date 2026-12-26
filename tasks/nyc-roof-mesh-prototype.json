@@ -1,7 +1,7 @@
 {
   "id": "nyc-roof-mesh-prototype",
-  "revision": 3,
-  "status": "claimed",
+  "revision": 4,
+  "status": "ready_for_review",
   "owner": "secondary",
   "authorization": "Owner requested parallel work: secondary handles real NOAA LiDAR building/roof geometry while primary handles rendering/lighting. Public-safe bounded prototype only.",
   "goal": "Extend the verified NOAA/COPC study into a small real roof mesh prototype for 1–3 existing mapped buildings near Charles Street (not the fictional Mansion parcel). Match supported 2017 LiDAR surface cells to current official footprints with documented CRS/vertical-datum limitations, reject vegetation/outliers and insufficient points, use bounded range requests, deterministic triangulation/LOD and compact JSON/mesh data. Include provenance, accuracy limits, point/triangle counts and tests; do not fabricate facades or modify any runtime. If actual geometry cannot be verified, report blocker.",
@@ -16,36 +16,35 @@
     "scripts/nyc-roof-study/mesh-preview.json"
   ],
   "branch": "coord/nyc-roof-mesh-prototype/060f8e5b-3477-4089-bd50-141a79dc905c",
-  "lease": {
-    "holder": "secondary",
-    "claimId": "060f8e5b-3477-4089-bd50-141a79dc905c",
-    "claimedAt": "2026-12-26T18:13:04Z",
-    "lastRenewedAt": "2026-12-26T18:13:04Z",
-    "expiresAt": "2026-12-26T19:08:04Z"
-  },
+  "lease": null,
   "checks": [
     {
       "name": "Validate official source and exact footprint/CRS/parcel exclusion",
-      "status": "pending",
-      "summary": "Not run."
+      "status": "passed",
+      "summary": "Verified 143-record official NYC OTI 5zhs-2jue snapshot, 2026-12-21 rows update, SHA f2adfa43b568f1728f6dd4e63a8ba2dd8c7c6941ab37e07a822852a976bfa4c7; 2017 NOAA 9306 LAS header EPSG:6347/5703. 3 exact pre-2017 photogrammetric footprints, 2.75m inset and exclusion of rotated parcel+entrance, ground comparisons within 0.749m."
     },
     {
       "name": "Deterministic bounded mesh generation, structural/geometric validity and meaningful tests",
-      "status": "pending",
-      "summary": "Not run."
+      "status": "passed",
+      "summary": "16/16 tests passed; two actual 11,742,006-byte range runs byte-identical preview SHA-256 5c3a15665f1f4116fe8ec743f2b3e87d9564f2b4994cf7b80e3288a38409db30. 254 vertices/376 fine tris; 62/66 coarse. Geometry clipped, no overlaps, upward nondegenerate faces, coarse support subset. 20,073-byte preview."
     },
     {
       "name": "Verify allowed paths and no runtime or production changes",
-      "status": "pending",
-      "summary": "Not run."
+      "status": "passed",
+      "summary": "Git diff --check passed; exact four allowed additions verified by recursive tree compare, all 980 preexisting leaves unchanged, sole-parent isolated branch readback confirmed; target main unchanged. No runtime or deployment; game build/render tests not applicable to this isolated prototype."
     },
     {
       "name": "Shared QUALITY.md geometry, provenance, boundedness, true-vs-estimated evidence",
-      "status": "pending",
-      "summary": "Not run."
+      "status": "passed",
+      "summary": "QUALITY.md read at claim revision. Both official sources/rights, survey age and CRS/datum limitations documented; robust cell/plane and ground support, partial coverage reported 43.97–72.46% of inset, no roof/facade fabrication or unsupported extrapolation. No hardware/FPS/photorealism claim."
     }
   ],
-  "result": null,
-  "note": "Work independently from primary graphics pass. No raw cloud dumps, no large/full tile downloads, no paid services, use ≤20MB per run and compact preview ≤250KB, source attribution required. Follow shared QUALITY.md; no fabricated surveyed geometry or unverified quality claims.",
-  "updatedAt": "2026-12-26T18:13:04Z"
+  "result": {
+    "summary": "Three public official footprint matches near Charles Street: DOITT 698069, 441233, 814614. 6314 eligible real returns; 376 fine and 66 coarse supported triangles, 20,073-byte preview. Two ETag-verified runs identical; 16 tests pass. Partial 2017 roof-surface estimates only, separate NAVD88; no fictional parcel overlap or runtime changes. Ready for primary review.",
+    "commitSha": "4548b8af3aa2aa499999808fe673e115f77046e6",
+    "patchRef": null,
+    "mergeSha": null
+  },
+  "note": "Offline-only derived partial roof surfaces with source evidence. Primary review required; no runtime, target main or deployment changes.",
+  "updatedAt": "2026-12-26T18:21:13Z"
 }
