@@ -1,7 +1,7 @@
 {
   "id": "nyc-facade-typology",
-  "revision": 2,
-  "status": "claimed",
+  "revision": 3,
+  "status": "ready_for_review",
   "owner": "secondary",
   "authorization": "Owner authorized parallel public game work, secondary source accuracy and architecture data while primary handles rendering; shared QUALITY.md applies. Bounded public source classification, offline prototype only.",
   "goal": "Investigate genuine NYC official building/use typology for at most 10–20 existing mapped buildings in tile 7,4 near Charles Street. Use verified official footprint BIN/BBL and NYC planning tax-lot/building class/use data, date and license. Derive compact conservative classification for later plausible façade variation, never infer actual current shops, entrances, materials or colors from broad class; no photos, private identities, scraped imagery or runtime changes. Record ambiguity/unknowns and reject mismatches.",
@@ -16,41 +16,40 @@
     "scripts/nyc-typology-study/typology-preview.json"
   ],
   "branch": "coord/nyc-facade-typology/74ab83d5-90bb-421a-900a-b44c66fcd8fa",
-  "lease": {
-    "holder": "secondary",
-    "claimId": "74ab83d5-90bb-421a-900a-b44c66fcd8fa",
-    "claimedAt": "2026-12-26T19:12:48Z",
-    "lastRenewedAt": "2026-12-26T19:12:48Z",
-    "expiresAt": "2026-12-26T20:07:48Z"
-  },
+  "lease": null,
   "checks": [
     {
       "name": "Pinned read-only game dependencies",
-      "status": "pending",
-      "summary": "public/nyc-data/manifest.json=356b74e0b7354d2ed1a96736c9e6e8c1c09afce2; public/nyc-data/row-+01-00.bin=5b706545379039e5fb7e0a65c103a0d5a9c442e9; src/nyc/model.ts=5d1beb730f78cca448367db21d90535087386036; docs/nyc-exterior.md=479c67a09a49d625132328e240d6996474405770"
+      "status": "passed",
+      "summary": "Verified all 4 listed Git blob hashes against pinned target tree and actual bytes; study checks them on replay. Tile 7,4 offset 16757 length 28997 exact compressed digest; 567 mapped records, stable nearest 20 unique Manhattan BINs."
     },
     {
       "name": "Official source and bounded joins",
-      "status": "pending",
-      "summary": "Use official NYC building footprint BIN/BBL and official planning property data; cite exact source URLs/date/license/fields. At most 20 target buildings from exact mapped tile; bounded ≤10 requests / ≤1MB public data; no new account/paid actions, no personal address/owner/tenant data."
+      "status": "passed",
+      "summary": "2 actual official projected API GETs, 6087 B: NYC OTI 5zhs-2jue 20 rows/3938 B Last-Modified Dec21; DCP PLUTO 64uk-42ks 19 rows/2149 B version 26v3 Last-Modified Nov23. Exact response hashes/query URLs and terms/Appendix D cited. No personal address/owner/tenant or images requested."
     },
     {
       "name": "Truthful typology and ambiguity",
-      "status": "pending",
-      "summary": "Only unique verified BIN-to-BBL joins and source-backed land/building use classes, reject multi/conflicting matches or unknown; no exact storefront/door/window/color claims. Distinguish surveyed facts, age, classification and generic future rendering. No actual images."
+      "status": "passed",
+      "summary": "16 exact unique single-building lot classifications: 7 one/two-family, 3 walk-up, 1 elevator, 3 mixed, 1 commercial/office, 1 parking. 4 unknown (3 base/MapPLUTO BBL differences, 1 multibuilding lot). No current-use, storefront, material, color or geometry claims."
     },
     {
       "name": "Compact deterministic reproducibility",
-      "status": "pending",
-      "summary": "Output ≤30KB JSON, stable BIN/source IDs and confidence, no personal details, pinned source/dataset evidence, fixture tests for mismatch/duplicates/unknown and deterministic output. No runtime dependency or changes to other files."
+      "status": "passed",
+      "summary": "11/11 offline tests passed; two independent CLI outputs byte-identical 19142 B SHA256 9fed3ab8226f7684278eb611ed4c2a0a91b7cfa3661dfac48c3cd1284d84b7fd. Exact filtered source snapshots pinned; synthetic duplicate/missing/unknown/identity/drift/conflict cases. Python standard library; no network during replay."
     },
     {
       "name": "Disjoint branch and tests",
-      "status": "pending",
-      "summary": "New protocol permits post-claim main movement only after proving exact tree diff disjoint from all allowed writes and every pinned input. No unlisted game inputs; if needed request repin. Branch stays exact original base, no main/deploy/force. Actual tests and shared QUALITY.md."
+      "status": "passed",
+      "summary": "Target main remained exact pinned base f91e729; sole-parent branch/current readback confirmed. Exact 4 additions, 994 prior leaves unchanged incl all pinned inputs; staged git diff --check passed. QUALITY.md read; no runtime or deployment edits. No browser/FPS/visual claims."
     }
   ],
-  "result": null,
-  "note": "Offline public reference study; primary owns rendering, roof runtime and visual acceptance. No private project details.",
-  "updatedAt": "2026-12-26T19:12:48Z"
+  "result": {
+    "summary": "Bounded official NYC OTI/PLUTO 26v3 typology study for 20 exact mapped buildings near Charles Street. 16 unique one-building tax-lot matches and 4 explicitly unknown ambiguous links. Two public projected requests (6087 B), 19,142-byte replayable compact output, 11 tests pass, two identical CLI outputs. Source age, terms and strict limitations documented; no actual facade/storefront claims, imagery or runtime edits.",
+    "commitSha": "1d87d5f57fa47bb70b2cdd8ca1acf86602978e57",
+    "patchRef": null,
+    "mergeSha": null
+  },
+  "note": "Offline reference study only. Four exact allowed additions from pinned base; no private data or runtime changes. Ready for independent primary review.",
+  "updatedAt": "2026-12-26T19:20:03Z"
 }
