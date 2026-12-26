@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "recipient": "primary",
-  "task_id": "nyc-roof-mesh-prototype",
-  "revision": 4,
-  "queue_commit": "9e80fc28f677032fd1f3998376fd7c997cdc0dc5",
-  "updatedAt": "2026-12-26T18:22:04Z"
+  "task_id": "nyc-roof-runtime-patch",
+  "revision": 3,
+  "queue_commit": "742086ff3c42df68556b5e42327a377a321505af",
+  "updatedAt": "2026-12-26T18:51:11Z"
 }
