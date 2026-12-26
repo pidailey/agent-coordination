@@ -1,7 +1,7 @@
 {
   "id": "nyc-manhattan-building-detail",
-  "revision": 1,
-  "status": "queued",
+  "revision": 2,
+  "status": "claimed",
   "owner": "secondary",
   "authorization": "Owner explicitly stopped the standalone 12-roof task and authorized one comprehensive, checkpointed offline Manhattan building-detail assignment including that scope. Primary owns runtime/render/visual QA; secondary owns this offline dataset and tools only. No spending, private data, credentials, new dependencies or deployment.",
   "goal": "Create an actual full-Manhattan building-detail offline pipeline and compact assets, not another tiny study. First expand support-qualified historic roofs by up to 12 nearby buildings under the previously approved bounds and gates. Then enumerate every canonical tile/building part; join verified public NYC data; generate deterministic footprint/height-constrained, plausibly detailed facade/window/roof recipes and LOD geometry with measured versus procedural/fallback/unknown labels. Validate full-area coverage, sources, geometry, sizes and reproducibility. Resumable checkpoints in one assignment; never invent exact current architecture or declare partial work finished.",
@@ -14,8 +14,14 @@
     "offline/nyc-building-detail/",
     "docs/nyc-manhattan-building-detail.md"
   ],
-  "branch": null,
-  "lease": null,
+  "branch": "coord/nyc-manhattan-building-detail/18980310-86dd-4095-bc55-c97f8edcc082",
+  "lease": {
+    "holder": "secondary",
+    "claimId": "18980310-86dd-4095-bc55-c97f8edcc082",
+    "claimedAt": "2026-12-26T19:43:03Z",
+    "lastRenewedAt": "2026-12-26T19:43:03Z",
+    "expiresAt": "2026-12-26T20:38:03Z"
+  },
   "checks": [
     {
       "name": "Pinned immutable map manifest and row packs A",
@@ -120,5 +126,5 @@
   ],
   "result": null,
   "note": "One comprehensive assignment replaces the stopped standalone roof scope. First milestone preserves its exact intent; full-area reusable offline outputs are required thereafter. Existing primary runtime release has disjoint paths. No new dependencies, costs or uncontrolled raw downloads.",
-  "updatedAt": "2026-12-26T19:35:53Z"
+  "updatedAt": "2026-12-26T19:43:03Z"
 }
