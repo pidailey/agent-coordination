@@ -1,7 +1,7 @@
 {
   "id": "nyc-roof-runtime-patch",
-  "revision": 2,
-  "status": "claimed",
+  "revision": 3,
+  "status": "ready_for_review",
   "owner": "secondary",
   "authorization": "Owner authorized ongoing parallel public game work; secondary handles actual roof geometry and primary rendering. Offline exporter only, shared QUALITY.md applies.",
   "goal": "Create deterministic compact offline runtime-ready roof patch for the three accepted matched Manhattan buildings. Preserve original supported 2m roof faces, triangulate only uncovered existing flat cap fallback (not overlay), correct coordinate/datum and exact geometry fingerprints. No fetching new data, runtime edits, fake modern roof, or production changes.",
@@ -16,46 +16,45 @@
     "docs/nyc-roof-runtime-patch.md"
   ],
   "branch": "coord/nyc-roof-runtime-patch/d2ec8fb0-9a66-4d5e-ae20-f1579adb30cb",
-  "lease": {
-    "holder": "secondary",
-    "claimId": "d2ec8fb0-9a66-4d5e-ae20-f1579adb30cb",
-    "claimedAt": "2026-12-26T18:42:43Z",
-    "lastRenewedAt": "2026-12-26T18:42:43Z",
-    "expiresAt": "2026-12-26T19:37:43Z"
-  },
+  "lease": null,
   "checks": [
     {
       "name": "Pin exact tile and preview",
-      "status": "pending",
-      "summary": "Read only tile 7,4 public/nyc-data/row-+01-00.bin offset16757,len28997 pack SHA256 2ed5ad348c67aee7fde41b10a3d905e2afe35ade3153b169e47c3e482173e46b compressed SHA20ab9d9840bb7c92f3ab39b1aa4575b212bfc50a7c23922262e0497a0302a4a8 mesh-preview SHA5c3a15665f1f4116fe8ec743f2b3e87d9564f2b4994cf7b80e3288a38409db30. Fail closed."
+      "status": "passed",
+      "summary": "Exact 428754-byte pack, 28997-byte member at offset 16757 (7,4), and approved preview SHA256 all matched. Only that gzip member decoded; wrong pack/preview/tile/version reject."
     },
     {
       "name": "Exact building matches",
-      "status": "pending",
-      "summary": "Unique BINs and compact JSON tuple SHA256: 1011862=3cd511e6ec72baa7b039a3b7dad0d1ac0c7748a951f36283fb5c5869447fa478; 1011753=47d8ed5a446c3cdddd0c0674ff1a62430f8ffded8b4312acc371b86e9b92180e; 1011855=3cc2adc7bf3fc4138e2e44244ea923d65cf9b42608cf56f79a619a94a301fe06. Check year/base/height/approx; footprint holes; reject fictional parcel."
+      "status": "passed",
+      "summary": "All 3 BIN/DOITT pairs uniquely matched and exact compact tuple SHA256 verified. Year/base/height/approx checked; rotated mansion+approach and cross-building footprint overlap rejected. Synthetic hole preservation tested."
     },
     {
       "name": "Runtime sidecar schema",
-      "status": "pending",
-      "summary": "Schema1 tileId/source hashes; BIN/DOITT and tuple fingerprint, tile-local metre x/z subtract 3584/2048, y original NAVD88. Keep 376 measured 2m triangles and support provenance exact. Separate fallback cap y=(baseDm+heightDm)/10. No invented roof, skirts or walls."
+      "status": "passed",
+      "summary": "Schema 1, tile origin 3584/2048 and three tuple hashes. 254 measured vertices, original 376 faces/index order/support unchanged; Y original NAVD88. 141 flat remainder triangles at original cap Y; separate groups, no skirts/walls."
     },
     {
       "name": "Geometry validity and coverage",
-      "status": "pending",
-      "summary": "Footprint minus union measured XY triangles; constrained triangulate only remainder, preserve holes. Zero positive-area overlap across/in each set; area conservation max(1e-5m²,1e-7*footprint area), finite upward nondegenerate, no unsupported bridging, no parcel or collision change."
+      "status": "passed",
+      "summary": "1977.935 m² total footprint = 752 supported + 1225.935 fallback m². GEOS constrained triangulation, preserved holes; valid upward faces, zero detected positive-area overlap (1e-8 m² numerical tolerance), area conservation, no unsupported bridging."
     },
     {
       "name": "Bounded deterministic output and tests",
-      "status": "pending",
-      "summary": "≤80KB compact JSON, byte-identical two executions, no external network/runtime deps. Test mismatch tile/BIN/duplicate/missing/changed tuple, hole crossing, nonfinite/degenerate/overlap/unsupported faces, output drift; report hashes, vertices/triangles, areas and mesh regressions."
+      "status": "passed",
+      "summary": "10/10 tests passed on Python 3/GEOS 3.13.1; two CLI runs identical 17803 B SHA256 06c290537402e381efceaf962c9157ba828d53a18420d8dc41bf3ad9541d2e07; fixture drift and malformed geometry reject. System GEOS only; no network in exporter."
     },
     {
       "name": "Shared quality and scope",
-      "status": "pending",
-      "summary": "Read QUALITY.md current, actual vs approximate source age/seams documented. Only four new files; no existing prototype/runtime/asset pack/Pages changes or screenshot/FPS claims; no paid actions or network."
+      "status": "passed",
+      "summary": "QUALITY.md read; docs distinguish 2017 supported surfaces from original approximate massing, visible seam limitations. git diff --cached --check passed; exact 4 allowed additions plus 984 unchanged base leaves, sole-parent branch/readback verified. No game runtime, FPS, visuals or deployment claims."
     }
   ],
-  "result": null,
-  "note": "Offline prototype integration preparation only; primary owns later renderer loader and visual QA. No deployment.",
-  "updatedAt": "2026-12-26T18:42:43Z"
+  "result": {
+    "summary": "Offline runtime sidecar for tile 7,4: 3 exact BIN/DOITT matches; 376 original supported triangles (254 vertices), 141 flat fallback triangles (141 vertices), 1977.935 m² partition with no detected overlap. Original NAVD88 y and support retained; fallback only uncovered cap. 17,803-byte deterministic output; 10 tests pass; exact four additions only. Renderer integration and visual QA remain primary work.",
+    "commitSha": "2a65d439b6720e7e2b8628d4cfc1f0e33bb46077",
+    "patchRef": null,
+    "mergeSha": null
+  },
+  "note": "Offline exporter only. Verified isolated branch from pinned base; no runtime edits, production writes, new data or network in generation. Ready for independent primary review.",
+  "updatedAt": "2026-12-26T18:50:02Z"
 }
