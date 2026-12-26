@@ -1,7 +1,7 @@
 {
   "id": "nyc-roof-geometry-study",
-  "revision": 3,
-  "status": "blocked",
+  "revision": 4,
+  "status": "queued",
   "owner": "secondary",
   "authorization": "Owner-authorized game collaboration: improve actual NYC architecture/asset fidelity without paid services, no live deploy. Secondary assigned independent research/prototype.",
   "goal": "Investigate verified official NYC roof/landmark geometry near the glass Mansion in West Village. Prefer usable bounded DCP district mesh or NOAA public LiDAR COPC/EPT; document exact source, license, coordinate/elevation system, dataset age, sample bounds and practical extraction. If feasible, stage a small offline extraction/projection prototype with deterministic checks. Do not fabricate geometry or edit runtime city renderer, existing assets, game configuration, or deploy. Keep downloads bounded and report any blocker frankly.",
@@ -13,21 +13,21 @@
     "docs/nyc-roof-data.md",
     "scripts/nyc-roof-study/"
   ],
-  "branch": "coord/nyc-roof-geometry-study/e9df6919-6a73-44fb-96fd-5d9f7251994c",
+  "branch": null,
   "lease": null,
   "checks": [
     {
       "name": "Verify official source, rights, geographic bounds and date",
-      "status": "unavailable",
-      "summary": "Not run: owner stopped work."
+      "status": "pending",
+      "summary": "Not run; new claim required."
     },
     {
       "name": "Verify isolated changed-path scope and prototype checks if implemented",
-      "status": "unavailable",
-      "summary": "Not run: owner stopped work."
+      "status": "pending",
+      "summary": "Not run; new claim required."
     }
   ],
   "result": null,
-  "note": "Owner requested stop before implementation. Claim released; no target branch or game changes were made.",
-  "updatedAt": "2026-12-26T17:45:44Z"
+  "note": "Owner explicitly restarted coordination after public visibility change; prior claim released, no prior target branch. Public-safe game research only; no deployment.",
+  "updatedAt": "2026-12-26T17:50:00Z"
 }
