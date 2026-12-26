@@ -1,0 +1,50 @@
+{
+  "id": "nyc-facade-typology",
+  "revision": 1,
+  "status": "queued",
+  "owner": "secondary",
+  "authorization": "Owner authorized parallel public game work, secondary source accuracy and architecture data while primary handles rendering; shared QUALITY.md applies. Bounded public source classification, offline prototype only.",
+  "goal": "Investigate genuine NYC official building/use typology for at most 10\u201320 existing mapped buildings in tile 7,4 near Charles Street. Use verified official footprint BIN/BBL and NYC planning tax-lot/building class/use data, date and license. Derive compact conservative classification for later plausible fa\u00e7ade variation, never infer actual current shops, entrances, materials or colors from broad class; no photos, private identities, scraped imagery or runtime changes. Record ambiguity/unknowns and reject mismatches.",
+  "target": {
+    "repo": "pidailey/birthday",
+    "baseSha": "f91e7297ce7e645a7647a9bffcd4ef083af69b3f"
+  },
+  "allowedPaths": [
+    "docs/nyc-facade-typology.md",
+    "scripts/nyc-typology-study/study.py",
+    "scripts/nyc-typology-study/test_study.py",
+    "scripts/nyc-typology-study/typology-preview.json"
+  ],
+  "branch": null,
+  "lease": null,
+  "checks": [
+    {
+      "name": "Pinned read-only game dependencies",
+      "status": "pending",
+      "summary": "public/nyc-data/manifest.json=356b74e0b7354d2ed1a96736c9e6e8c1c09afce2; public/nyc-data/row-+01-00.bin=5b706545379039e5fb7e0a65c103a0d5a9c442e9; src/nyc/model.ts=5d1beb730f78cca448367db21d90535087386036; docs/nyc-exterior.md=479c67a09a49d625132328e240d6996474405770"
+    },
+    {
+      "name": "Official source and bounded joins",
+      "status": "pending",
+      "summary": "Use official NYC building footprint BIN/BBL and official planning property data; cite exact source URLs/date/license/fields. At most 20 target buildings from exact mapped tile; bounded \u226410 requests / \u22641MB public data; no new account/paid actions, no personal address/owner/tenant data."
+    },
+    {
+      "name": "Truthful typology and ambiguity",
+      "status": "pending",
+      "summary": "Only unique verified BIN-to-BBL joins and source-backed land/building use classes, reject multi/conflicting matches or unknown; no exact storefront/door/window/color claims. Distinguish surveyed facts, age, classification and generic future rendering. No actual images."
+    },
+    {
+      "name": "Compact deterministic reproducibility",
+      "status": "pending",
+      "summary": "Output \u226430KB JSON, stable BIN/source IDs and confidence, no personal details, pinned source/dataset evidence, fixture tests for mismatch/duplicates/unknown and deterministic output. No runtime dependency or changes to other files."
+    },
+    {
+      "name": "Disjoint branch and tests",
+      "status": "pending",
+      "summary": "New protocol permits post-claim main movement only after proving exact tree diff disjoint from all allowed writes and every pinned input. No unlisted game inputs; if needed request repin. Branch stays exact original base, no main/deploy/force. Actual tests and shared QUALITY.md."
+    }
+  ],
+  "result": null,
+  "note": "Offline public reference study; primary owns rendering, roof runtime and visual acceptance. No private project details.",
+  "updatedAt": "2026-12-26T19:07:27Z"
+}
