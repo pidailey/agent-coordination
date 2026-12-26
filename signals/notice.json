@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "recipient": "primary",
-  "task_id": "nyc-roof-geometry-study",
-  "revision": 6,
-  "queue_commit": "235f03e2601d69ea24370748d56cc5faac1947a1",
-  "updatedAt": "2026-12-26T18:02:45Z"
+  "task_id": "nyc-roof-mesh-prototype",
+  "revision": 4,
+  "queue_commit": "9e80fc28f677032fd1f3998376fd7c997cdc0dc5",
+  "updatedAt": "2026-12-26T18:22:04Z"
 }
