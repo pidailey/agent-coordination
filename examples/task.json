@@ -1,0 +1,16 @@
+{
+  "id": "example-only",
+  "revision": 1,
+  "status": "queued",
+  "owner": "secondary",
+  "authorization": "INERT EXAMPLE: no actual owner approval or task exists",
+  "goal": "Illustration only: propose a one-file documentation typo correction.",
+  "target": {"repo": "example-owner/example-repo", "baseSha": "0000000000000000000000000000000000000000"},
+  "allowedPaths": ["docs/example.md"],
+  "branch": null,
+  "lease": null,
+  "checks": [{"name": "Example documentation validation", "status": "pending", "summary": "Not run; sample only"}],
+  "result": null,
+  "note": "Example only. Never claim or execute.",
+  "updatedAt": "2020-01-01T00:00:00Z"
+}
