@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "recipient": "primary",
-  "task_id": "nyc-roof-runtime-patch",
+  "task_id": "nyc-facade-typology",
   "revision": 3,
-  "queue_commit": "742086ff3c42df68556b5e42327a377a321505af",
-  "updatedAt": "2026-12-26T18:51:11Z"
+  "queue_commit": "aa745d9c3aebfe9c0df788454e909c9bc4f03d2f",
+  "updatedAt": "2026-12-26T19:21:16Z"
 }
