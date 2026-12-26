@@ -1,0 +1,55 @@
+{
+  "id": "nyc-roof-runtime-patch",
+  "revision": 1,
+  "status": "queued",
+  "owner": "secondary",
+  "authorization": "Owner authorized ongoing parallel public game work; secondary handles actual roof geometry and primary rendering. Offline exporter only, shared QUALITY.md applies.",
+  "goal": "Create deterministic compact offline runtime-ready roof patch for the three accepted matched Manhattan buildings. Preserve original supported 2m roof faces, triangulate only uncovered existing flat cap fallback (not overlay), correct coordinate/datum and exact geometry fingerprints. No fetching new data, runtime edits, fake modern roof, or production changes.",
+  "target": {
+    "repo": "pidailey/birthday",
+    "baseSha": "4548b8af3aa2aa499999808fe673e115f77046e6"
+  },
+  "allowedPaths": [
+    "scripts/nyc-roof-study/export_runtime_patch.py",
+    "scripts/nyc-roof-study/test_runtime_patch.py",
+    "scripts/nyc-roof-study/roof-runtime-patch-preview.json",
+    "docs/nyc-roof-runtime-patch.md"
+  ],
+  "branch": null,
+  "lease": null,
+  "checks": [
+    {
+      "name": "Pin exact tile and preview",
+      "status": "pending",
+      "summary": "Read only tile 7,4 public/nyc-data/row-+01-00.bin offset16757,len28997 pack SHA256 2ed5ad348c67aee7fde41b10a3d905e2afe35ade3153b169e47c3e482173e46b compressed SHA20ab9d9840bb7c92f3ab39b1aa4575b212bfc50a7c23922262e0497a0302a4a8 mesh-preview SHA5c3a15665f1f4116fe8ec743f2b3e87d9564f2b4994cf7b80e3288a38409db30. Fail closed."
+    },
+    {
+      "name": "Exact building matches",
+      "status": "pending",
+      "summary": "Unique BINs and compact JSON tuple SHA256: 1011862=3cd511e6ec72baa7b039a3b7dad0d1ac0c7748a951f36283fb5c5869447fa478; 1011753=47d8ed5a446c3cdddd0c0674ff1a62430f8ffded8b4312acc371b86e9b92180e; 1011855=3cc2adc7bf3fc4138e2e44244ea923d65cf9b42608cf56f79a619a94a301fe06. Check year/base/height/approx; footprint holes; reject fictional parcel."
+    },
+    {
+      "name": "Runtime sidecar schema",
+      "status": "pending",
+      "summary": "Schema1 tileId/source hashes; BIN/DOITT and tuple fingerprint, tile-local metre x/z subtract 3584/2048, y original NAVD88. Keep 376 measured 2m triangles and support provenance exact. Separate fallback cap y=(baseDm+heightDm)/10. No invented roof, skirts or walls."
+    },
+    {
+      "name": "Geometry validity and coverage",
+      "status": "pending",
+      "summary": "Footprint minus union measured XY triangles; constrained triangulate only remainder, preserve holes. Zero positive-area overlap across/in each set; area conservation max(1e-5m\u00b2,1e-7*footprint area), finite upward nondegenerate, no unsupported bridging, no parcel or collision change."
+    },
+    {
+      "name": "Bounded deterministic output and tests",
+      "status": "pending",
+      "summary": "\u226480KB compact JSON, byte-identical two executions, no external network/runtime deps. Test mismatch tile/BIN/duplicate/missing/changed tuple, hole crossing, nonfinite/degenerate/overlap/unsupported faces, output drift; report hashes, vertices/triangles, areas and mesh regressions."
+    },
+    {
+      "name": "Shared quality and scope",
+      "status": "pending",
+      "summary": "Read QUALITY.md current, actual vs approximate source age/seams documented. Only four new files; no existing prototype/runtime/asset pack/Pages changes or screenshot/FPS claims; no paid actions or network."
+    }
+  ],
+  "result": null,
+  "note": "Offline prototype integration preparation only; primary owns later renderer loader and visual QA. No deployment.",
+  "updatedAt": "2026-12-26T18:28:22Z"
+}

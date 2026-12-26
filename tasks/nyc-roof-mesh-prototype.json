@@ -1,10 +1,10 @@
 {
   "id": "nyc-roof-mesh-prototype",
-  "revision": 4,
-  "status": "ready_for_review",
+  "revision": 5,
+  "status": "completed",
   "owner": "secondary",
   "authorization": "Owner requested parallel work: secondary handles real NOAA LiDAR building/roof geometry while primary handles rendering/lighting. Public-safe bounded prototype only.",
-  "goal": "Extend the verified NOAA/COPC study into a small real roof mesh prototype for 1–3 existing mapped buildings near Charles Street (not the fictional Mansion parcel). Match supported 2017 LiDAR surface cells to current official footprints with documented CRS/vertical-datum limitations, reject vegetation/outliers and insufficient points, use bounded range requests, deterministic triangulation/LOD and compact JSON/mesh data. Include provenance, accuracy limits, point/triangle counts and tests; do not fabricate facades or modify any runtime. If actual geometry cannot be verified, report blocker.",
+  "goal": "Extend the verified NOAA/COPC study into a small real roof mesh prototype for 1\u20133 existing mapped buildings near Charles Street (not the fictional Mansion parcel). Match supported 2017 LiDAR surface cells to current official footprints with documented CRS/vertical-datum limitations, reject vegetation/outliers and insufficient points, use bounded range requests, deterministic triangulation/LOD and compact JSON/mesh data. Include provenance, accuracy limits, point/triangle counts and tests; do not fabricate facades or modify any runtime. If actual geometry cannot be verified, report blocker.",
   "target": {
     "repo": "pidailey/birthday",
     "baseSha": "38c1074c21073ae89263ec72e696e0d3e970c252"
@@ -36,15 +36,15 @@
     {
       "name": "Shared QUALITY.md geometry, provenance, boundedness, true-vs-estimated evidence",
       "status": "passed",
-      "summary": "QUALITY.md read at claim revision. Both official sources/rights, survey age and CRS/datum limitations documented; robust cell/plane and ground support, partial coverage reported 43.97–72.46% of inset, no roof/facade fabrication or unsupported extrapolation. No hardware/FPS/photorealism claim."
+      "summary": "QUALITY.md read at claim revision. Both official sources/rights, survey age and CRS/datum limitations documented; robust cell/plane and ground support, partial coverage reported 43.97\u201372.46% of inset, no roof/facade fabrication or unsupported extrapolation. No hardware/FPS/photorealism claim."
     }
   ],
   "result": {
     "summary": "Three public official footprint matches near Charles Street: DOITT 698069, 441233, 814614. 6314 eligible real returns; 376 fine and 66 coarse supported triangles, 20,073-byte preview. Two ETag-verified runs identical; 16 tests pass. Partial 2017 roof-surface estimates only, separate NAVD88; no fictional parcel overlap or runtime changes. Ready for primary review.",
     "commitSha": "4548b8af3aa2aa499999808fe673e115f77046e6",
     "patchRef": null,
-    "mergeSha": null
+    "mergeSha": "4548b8af3aa2aa499999808fe673e115f77046e6"
   },
-  "note": "Offline-only derived partial roof surfaces with source evidence. Primary review required; no runtime, target main or deployment changes.",
-  "updatedAt": "2026-12-26T18:21:13Z"
+  "note": "Primary exact review accepted offline research only. Official footprint snapshot and 376/66 fine/coarse triangles verified independently; two exact offline tests passed; full 16 tests and raw extraction are secondary-reported. No runtime claim. Exact nonforce merge verified.",
+  "updatedAt": "2026-12-26T18:28:22Z"
 }
