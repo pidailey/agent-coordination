@@ -1,7 +1,7 @@
 {
   "id": "nyc-roof-geometry-study",
-  "revision": 5,
-  "status": "claimed",
+  "revision": 6,
+  "status": "ready_for_review",
   "owner": "secondary",
   "authorization": "Owner-authorized game collaboration: improve actual NYC architecture/asset fidelity without paid services, no live deploy. Secondary assigned independent research/prototype.",
   "goal": "Investigate verified official NYC roof/landmark geometry near the glass Mansion in West Village. Prefer usable bounded DCP district mesh or NOAA public LiDAR COPC/EPT; document exact source, license, coordinate/elevation system, dataset age, sample bounds and practical extraction. If feasible, stage a small offline extraction/projection prototype with deterministic checks. Do not fabricate geometry or edit runtime city renderer, existing assets, game configuration, or deploy. Keep downloads bounded and report any blocker frankly.",
@@ -14,26 +14,25 @@
     "scripts/nyc-roof-study/"
   ],
   "branch": "coord/nyc-roof-geometry-study/36446f1f-bb32-4b40-b5ce-4d1d683e2dc6",
-  "lease": {
-    "holder": "secondary",
-    "claimId": "36446f1f-bb32-4b40-b5ce-4d1d683e2dc6",
-    "claimedAt": "2026-12-26T17:53:45Z",
-    "lastRenewedAt": "2026-12-26T17:53:45Z",
-    "expiresAt": "2026-12-26T18:48:45Z"
-  },
+  "lease": null,
   "checks": [
     {
       "name": "Verify official source, rights, geographic bounds and date",
-      "status": "pending",
-      "summary": "Not run; new claim required."
+      "status": "passed",
+      "summary": "NOAA InPort 64728 / COPC 9306: 2017-May–July, access/use conditions checked; EPSG:6347 + 5703 verified in LAS header, 250 m square. DCP 2014 district source/terms verified; district mesh not downloaded. Two real range extractions matched."
     },
     {
       "name": "Verify isolated changed-path scope and prototype checks if implemented",
-      "status": "pending",
-      "summary": "Not run; new claim required."
+      "status": "passed",
+      "summary": "7/7 isolated tests passed; two actual runs byte-identical SHA-256 bc8bed828742a03126d5babaa4477f0725518db6b29b7827ec4026bd9d2f6b40. Git diff --check passed; exact 3 allowed additions, 977 prior leaves unchanged. Full game suite not run (no runtime change)."
     }
   ],
-  "result": null,
-  "note": "Owner explicitly restarted coordination after public visibility change; prior claim released, no prior target branch. Public-safe game research only; no deployment.",
-  "updatedAt": "2026-12-26T17:53:45Z"
+  "result": {
+    "summary": "Official NOAA COPC study and deterministic bounded prototype: 774,669 real points in 250 x 250 m, 11,742,006 bytes via 11 ranges per run, 15,618 candidate surface cells. NAVD88 separated from the game CRS. DCP 2014 model documented as complementary; no fabricated or imported roof mesh. Docs and two isolated scripts only; 7 tests pass, repeat output identical. Ready for independent primary review.",
+    "commitSha": "38c1074c21073ae89263ec72e696e0d3e970c252",
+    "patchRef": null,
+    "mergeSha": null
+  },
+  "note": "Study only. No target main, runtime, asset, deployment or private data changes. Primary review required.",
+  "updatedAt": "2026-12-26T18:01:11Z"
 }
