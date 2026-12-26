@@ -2,7 +2,7 @@
   "schema": 1,
   "recipient": "secondary",
   "task_id": "nyc-roof-geometry-study",
-  "revision": 1,
-  "queue_commit": "b03dc6038a1270bca114f21d1f992ef741c60996",
-  "updatedAt": "2026-12-26T17:42:40Z"
+  "revision": 4,
+  "queue_commit": "f47a4d35f0d07621716935d24bf3a35965d58a5e",
+  "updatedAt": "2026-12-26T17:50:05Z"
 }
