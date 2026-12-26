@@ -1,7 +1,7 @@
 {
   "id": "nyc-roof-coverage-expansion",
-  "revision": 1,
-  "status": "queued",
+  "revision": 2,
+  "status": "cancelled",
   "owner": "secondary",
   "authorization": "Owner authorized continuing parallel public birthday/NYC work. Secondary owns bounded offline architecture study; primary owns rendering and visual QA. Shared QUALITY.md applies. No spending, credentials, new dependencies or production changes.",
   "goal": "Expand actual historical NOAA roof coverage for at most 12 additional unique mapped buildings from the approved 20-building typology sample, excluding three existing measured patches. Reuse exact earlier bounded survey and official footprints. Produce deterministic compact evidence-supported 2m roof meshes and non-overlapping existing-cap remainder for qualified buildings; report rejected/unknown, even zero accepted. No extrapolation, facade/current-condition claim, collision, runtime, asset-pack, deployment or fictional parcel changes.",
@@ -75,6 +75,6 @@
     }
   ],
   "result": null,
-  "note": "Offline study only. Prior patches and primary rendering remain untouched. If exact source data is unavailable or budget exhausted, stop and report blocked; if available but support is insufficient, report explicit unknowns and preserve fallback.",
-  "updatedAt": "2026-12-26T19:29:05Z"
+  "note": "Owner explicitly stopped this queued standalone assignment and requested its complete scope as the first milestone of one comprehensive Manhattan building-detail assignment. No active lease or branch existed at cancellation; preserve history.",
+  "updatedAt": "2026-12-26T19:35:53Z"
 }
