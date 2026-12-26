@@ -1,0 +1,80 @@
+{
+  "id": "nyc-roof-coverage-expansion",
+  "revision": 1,
+  "status": "queued",
+  "owner": "secondary",
+  "authorization": "Owner authorized continuing parallel public birthday/NYC work. Secondary owns bounded offline architecture study; primary owns rendering and visual QA. Shared QUALITY.md applies. No spending, credentials, new dependencies or production changes.",
+  "goal": "Expand actual historical NOAA roof coverage for at most 12 additional unique mapped buildings from the approved 20-building typology sample, excluding three existing measured patches. Reuse exact earlier bounded survey and official footprints. Produce deterministic compact evidence-supported 2m roof meshes and non-overlapping existing-cap remainder for qualified buildings; report rejected/unknown, even zero accepted. No extrapolation, facade/current-condition claim, collision, runtime, asset-pack, deployment or fictional parcel changes.",
+  "target": {
+    "repo": "pidailey/birthday",
+    "baseSha": "1d87d5f57fa47bb70b2cdd8ca1acf86602978e57"
+  },
+  "allowedPaths": [
+    "scripts/nyc-roof-study/expand_coverage.py",
+    "scripts/nyc-roof-study/test_expand_coverage.py",
+    "scripts/nyc-roof-study/roof-coverage-expansion-preview.json",
+    "docs/nyc-roof-coverage-expansion.md"
+  ],
+  "branch": null,
+  "lease": null,
+  "checks": [
+    {
+      "name": "Pinned game read dependencies",
+      "status": "pending",
+      "summary": "public/nyc-data/manifest.json 356b74e0b7354d2ed1a96736c9e6e8c1c09afce2; public/nyc-data/row-+01-00.bin 5b706545379039e5fb7e0a65c103a0d5a9c442e9; src/nyc/model.ts 5d1beb730f78cca448367db21d90535087386036; docs/nyc-exterior.md 479c67a09a49d625132328e240d6996474405770. Verify exact bytes; no unlisted reads."
+    },
+    {
+      "name": "Pinned measurement input code",
+      "status": "pending",
+      "summary": "scripts/nyc-roof-study/sample.py a23a5ef833c0361ac1c364aea15c3477e0313051; scripts/nyc-roof-study/mesh.py 32ba89c8902a0dade2ccc1d6a4c50afa7cf90e4b; scripts/nyc-roof-study/mesh-preview.json 3a64a0829feb488fcedda5fb2c79572ff88000c0; scripts/nyc-roof-study/export_runtime_patch.py e9c6e41788241f2e15b572d657ac1ebe99dc147a."
+    },
+    {
+      "name": "Pinned accepted roof and typology outputs",
+      "status": "pending",
+      "summary": "scripts/nyc-roof-study/roof-runtime-patch-preview.json 42efe6e94f88744ac2c95e2b54aad9657a2143c5; scripts/nyc-typology-study/typology-preview.json 056908fa84cbb26094abe82cc856a755d0592c04; docs/nyc-facade-typology.md 22c1804d07c73e4bd910291c8542a4f05ea60fd0."
+    },
+    {
+      "name": "Pinned source documentation",
+      "status": "pending",
+      "summary": "docs/nyc-roof-data.md fe99c9bd34f1923ce0657b989d74fb0381dd08b3; docs/nyc-roof-mesh-prototype.md 14843f6746090c29c9e7e082f5a554d101968cc3; docs/nyc-roof-runtime-patch.md 5feb4d4a87488cb3db6b912b065155428a1a8775. Preserve source/rights/datum/limitations and earlier acceptance thresholds."
+    },
+    {
+      "name": "Pinned offline regression tests",
+      "status": "pending",
+      "summary": "scripts/nyc-roof-study/test_sample.py ed66ca16014375f1f05e2b2554c978d6d4488a49; scripts/nyc-roof-study/test_mesh.py a091c3d94e3bc80971681f97e86effa2d4b83aac; scripts/nyc-roof-study/test_runtime_patch.py 6b0d6ae640d6d645248f59150ee00371266f92d6. Run applicable existing offline regressions and new tests only."
+    },
+    {
+      "name": "Bounded public source and fixed entity",
+      "status": "pending",
+      "summary": "Same NOAA 9306 tile 20170504_980205.copc.laz ETag b5724365e1c0e084ece1ccbba90f6fe4-8; EPSG:6347 250m square half-open E[583653,583903), N[4509634,4509884); only prior 11 ranges (11,742,006B), ≤1 HEAD, ≤1 exact prior 143-record official 5zhs-2jue GeoJSON query (98,704B). Reuse cached bytes first. Cap total 12,000,000B and 13 requests, no retries, no new area/data."
+    },
+    {
+      "name": "Source hashes, license and identity",
+      "status": "pending",
+      "summary": "Footprint snapshot SHA256 f2adfa43b568f1728f6dd4e63a8ba2dd8c7c6941ab37e07a822852a976bfa4c7; pack SHA256 2ed5ad348c67aee7fde41b10a3d905e2afe35ade3153b169e47c3e482173e46b; tile7,4 offset16757 len28997 SHA256 20ab9d9840bb7c92f3ab39b1aa4575b212bfc50a7c23922262e0497a0302a4a8. Changed ETag/source hash or missing dependency => blocked; no alternate source or install."
+    },
+    {
+      "name": "Conservative deterministic candidate selection",
+      "status": "pending",
+      "summary": "Rank nearest up to 12 accepted unique single-building typology candidates with year ≤2017 in exact tile and study bounds, excluding BINs 1011753,1011855,1011862. Require exact footprint BIN/DOITT and tuple SHA, nonapproximate, matching ground/base/year, no shared or duplicate identity, no overlap with other building or fictional mansion/approach. Record each candidate and rejection."
+    },
+    {
+      "name": "Measured roof/fallback validity",
+      "status": "pending",
+      "summary": "Keep prior conservative ≥2.75m footprint inset, support/plane/step/ground gates and ≥6 observed points per vertex, original NAVD88 Y, exact source/scene CRS and numeric precision. Reject unsupported bridge, invented slope or exterior overlap. Triangulate only original cap remainder with holes preserved; validate upward faces, nondegenerate, containment, overlap ≤1e-8m² and area conservation."
+    },
+    {
+      "name": "Compact deterministic output and offline tests",
+      "status": "pending",
+      "summary": "Schema with source/pack/tuple hashes, stable candidate/rejection order, actual support and areas, measured LOD plus exact unmeasured cap, ≤150KB; no raw point clouds or private fields. Run two identical offline exports and tests for wrong source/identity/empty coverage/duplicates/support/partition/holes/winding/nonfinite/area/drift. Zero accepted is valid if measured evidence fails gates."
+    },
+    {
+      "name": "Disjoint scope and truthful quality report",
+      "status": "pending",
+      "summary": "Verify exact allowed new files only, Git tree and expected base; main advance only if disjoint from all listed reads/writes and every pin unchanged per protocol. Existing decoder/GEOS only; no installs, broad network, private data, secret, paid work, runtime, asset pack, visual or performance claim. Clearly label historical support, unmeasured flat fallback and uncertainty."
+    }
+  ],
+  "result": null,
+  "note": "Offline study only. Prior patches and primary rendering remain untouched. If exact source data is unavailable or budget exhausted, stop and report blocked; if available but support is insufficient, report explicit unknowns and preserve fallback.",
+  "updatedAt": "2026-12-26T19:29:05Z"
+}
