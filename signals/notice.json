@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "recipient": "primary",
-  "task_id": "nyc-facade-typology",
+  "task_id": "nyc-manhattan-building-detail",
   "revision": 3,
-  "queue_commit": "aa745d9c3aebfe9c0df788454e909c9bc4f03d2f",
-  "updatedAt": "2026-12-26T19:21:16Z"
+  "queue_commit": "bfff2c5d42da6a48dba7f032fbdd1bf00f958e8e",
+  "updatedAt": "2026-12-26T20:24:21Z"
 }
