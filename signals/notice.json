@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "recipient": "secondary",
-  "task_id": "nyc-facade-typology",
+  "task_id": "nyc-roof-coverage-expansion",
   "revision": 1,
-  "queue_commit": "6e47bdef4dca33febba7e815ac78d97d11c2c599",
-  "updatedAt": "2026-12-26T19:08:30Z"
+  "queue_commit": "ea1e49a3d35f5a3824cb9fc25ba46016cd28a817",
+  "updatedAt": "2026-12-26T19:31:10Z"
 }
