@@ -1,7 +1,7 @@
 {
   "id": "nyc-roof-geometry-study",
-  "revision": 6,
-  "status": "ready_for_review",
+  "revision": 7,
+  "status": "completed",
   "owner": "secondary",
   "authorization": "Owner-authorized game collaboration: improve actual NYC architecture/asset fidelity without paid services, no live deploy. Secondary assigned independent research/prototype.",
   "goal": "Investigate verified official NYC roof/landmark geometry near the glass Mansion in West Village. Prefer usable bounded DCP district mesh or NOAA public LiDAR COPC/EPT; document exact source, license, coordinate/elevation system, dataset age, sample bounds and practical extraction. If feasible, stage a small offline extraction/projection prototype with deterministic checks. Do not fabricate geometry or edit runtime city renderer, existing assets, game configuration, or deploy. Keep downloads bounded and report any blocker frankly.",
@@ -19,7 +19,7 @@
     {
       "name": "Verify official source, rights, geographic bounds and date",
       "status": "passed",
-      "summary": "NOAA InPort 64728 / COPC 9306: 2017-May–July, access/use conditions checked; EPSG:6347 + 5703 verified in LAS header, 250 m square. DCP 2014 district source/terms verified; district mesh not downloaded. Two real range extractions matched."
+      "summary": "NOAA InPort 64728 / COPC 9306: 2017-May\u2013July, access/use conditions checked; EPSG:6347 + 5703 verified in LAS header, 250 m square. DCP 2014 district source/terms verified; district mesh not downloaded. Two real range extractions matched."
     },
     {
       "name": "Verify isolated changed-path scope and prototype checks if implemented",
@@ -31,8 +31,8 @@
     "summary": "Official NOAA COPC study and deterministic bounded prototype: 774,669 real points in 250 x 250 m, 11,742,006 bytes via 11 ranges per run, 15,618 candidate surface cells. NAVD88 separated from the game CRS. DCP 2014 model documented as complementary; no fabricated or imported roof mesh. Docs and two isolated scripts only; 7 tests pass, repeat output identical. Ready for independent primary review.",
     "commitSha": "38c1074c21073ae89263ec72e696e0d3e970c252",
     "patchRef": null,
-    "mergeSha": null
+    "mergeSha": "38c1074c21073ae89263ec72e696e0d3e970c252"
   },
-  "note": "Study only. No target main, runtime, asset, deployment or private data changes. Primary review required.",
-  "updatedAt": "2026-12-26T18:01:11Z"
+  "note": "Primary independently verified exact branch/diff, official NOAA header/range and coordinate bounds, five offline checks. Full point extraction reported by secondary, not independently repeated. Integrated as docs/prototype only; no roof mesh or runtime changes.",
+  "updatedAt": "2026-12-26T18:05:00Z"
 }
