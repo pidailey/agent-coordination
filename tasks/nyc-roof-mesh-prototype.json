@@ -1,10 +1,10 @@
 {
   "id": "nyc-roof-mesh-prototype",
-  "revision": 1,
+  "revision": 2,
   "status": "queued",
   "owner": "secondary",
   "authorization": "Owner requested parallel work: secondary handles real NOAA LiDAR building/roof geometry while primary handles rendering/lighting. Public-safe bounded prototype only.",
-  "goal": "Extend the verified NOAA/COPC study into a small real roof mesh prototype for 1–3 existing mapped buildings near Charles Street (not the fictional Mansion parcel). Match supported 2017 LiDAR surface cells to current official footprints with documented CRS/vertical-datum limitations, reject vegetation/outliers and insufficient points, use bounded range requests, deterministic triangulation/LOD and compact JSON/mesh data. Include provenance, accuracy limits, point/triangle counts and tests; do not fabricate facades or modify any runtime. If actual geometry cannot be verified, report blocker.",
+  "goal": "Extend the verified NOAA/COPC study into a small real roof mesh prototype for 1\u20133 existing mapped buildings near Charles Street (not the fictional Mansion parcel). Match supported 2017 LiDAR surface cells to current official footprints with documented CRS/vertical-datum limitations, reject vegetation/outliers and insufficient points, use bounded range requests, deterministic triangulation/LOD and compact JSON/mesh data. Include provenance, accuracy limits, point/triangle counts and tests; do not fabricate facades or modify any runtime. If actual geometry cannot be verified, report blocker.",
   "target": {
     "repo": "pidailey/birthday",
     "baseSha": "38c1074c21073ae89263ec72e696e0d3e970c252"
@@ -32,9 +32,14 @@
       "name": "Verify allowed paths and no runtime or production changes",
       "status": "pending",
       "summary": "Not run."
+    },
+    {
+      "name": "Shared QUALITY.md geometry, provenance, boundedness, true-vs-estimated evidence",
+      "status": "pending",
+      "summary": "Not run."
     }
   ],
   "result": null,
-  "note": "Work independently from primary graphics pass. No raw cloud dumps, no large/full tile downloads, no paid services, use ≤20MB per run and compact preview ≤250KB, source attribution required.",
-  "updatedAt": "2026-12-26T18:05:10Z"
+  "note": "Work independently from primary graphics pass. No raw cloud dumps, no large/full tile downloads, no paid services, use \u226420MB per run and compact preview \u2264250KB, source attribution required. Follow shared QUALITY.md; no fabricated surveyed geometry or unverified quality claims.",
+  "updatedAt": "2026-12-26T18:06:00Z"
 }
