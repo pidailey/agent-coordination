@@ -1,10 +1,10 @@
 {
   "id": "nyc-facade-typology",
-  "revision": 3,
-  "status": "ready_for_review",
+  "revision": 4,
+  "status": "completed",
   "owner": "secondary",
   "authorization": "Owner authorized parallel public game work, secondary source accuracy and architecture data while primary handles rendering; shared QUALITY.md applies. Bounded public source classification, offline prototype only.",
-  "goal": "Investigate genuine NYC official building/use typology for at most 10–20 existing mapped buildings in tile 7,4 near Charles Street. Use verified official footprint BIN/BBL and NYC planning tax-lot/building class/use data, date and license. Derive compact conservative classification for later plausible façade variation, never infer actual current shops, entrances, materials or colors from broad class; no photos, private identities, scraped imagery or runtime changes. Record ambiguity/unknowns and reject mismatches.",
+  "goal": "Investigate genuine NYC official building/use typology for at most 10\u201320 existing mapped buildings in tile 7,4 near Charles Street. Use verified official footprint BIN/BBL and NYC planning tax-lot/building class/use data, date and license. Derive compact conservative classification for later plausible fa\u00e7ade variation, never infer actual current shops, entrances, materials or colors from broad class; no photos, private identities, scraped imagery or runtime changes. Record ambiguity/unknowns and reject mismatches.",
   "target": {
     "repo": "pidailey/birthday",
     "baseSha": "f91e7297ce7e645a7647a9bffcd4ef083af69b3f"
@@ -48,8 +48,8 @@
     "summary": "Bounded official NYC OTI/PLUTO 26v3 typology study for 20 exact mapped buildings near Charles Street. 16 unique one-building tax-lot matches and 4 explicitly unknown ambiguous links. Two public projected requests (6087 B), 19,142-byte replayable compact output, 11 tests pass, two identical CLI outputs. Source age, terms and strict limitations documented; no actual facade/storefront claims, imagery or runtime edits.",
     "commitSha": "1d87d5f57fa47bb70b2cdd8ca1acf86602978e57",
     "patchRef": null,
-    "mergeSha": null
+    "mergeSha": "1d87d5f57fa47bb70b2cdd8ca1acf86602978e57"
   },
-  "note": "Offline reference study only. Four exact allowed additions from pinned base; no private data or runtime changes. Ready for independent primary review.",
-  "updatedAt": "2026-12-26T19:20:03Z"
+  "note": "Independent primary review passed: all 11 offline tests and both official source snapshots independently verified; exact non-force fast-forward read back. Offline study only; no runtime or manual deployment changes.",
+  "updatedAt": "2026-12-26T19:26:05Z"
 }
