@@ -1,7 +1,7 @@
 {
   "id": "nyc-roof-runtime-patch",
-  "revision": 3,
-  "status": "ready_for_review",
+  "revision": 4,
+  "status": "completed",
   "owner": "secondary",
   "authorization": "Owner authorized ongoing parallel public game work; secondary handles actual roof geometry and primary rendering. Offline exporter only, shared QUALITY.md applies.",
   "goal": "Create deterministic compact offline runtime-ready roof patch for the three accepted matched Manhattan buildings. Preserve original supported 2m roof faces, triangulate only uncovered existing flat cap fallback (not overlay), correct coordinate/datum and exact geometry fingerprints. No fetching new data, runtime edits, fake modern roof, or production changes.",
@@ -36,7 +36,7 @@
     {
       "name": "Geometry validity and coverage",
       "status": "passed",
-      "summary": "1977.935 m² total footprint = 752 supported + 1225.935 fallback m². GEOS constrained triangulation, preserved holes; valid upward faces, zero detected positive-area overlap (1e-8 m² numerical tolerance), area conservation, no unsupported bridging."
+      "summary": "1977.935 m\u00b2 total footprint = 752 supported + 1225.935 fallback m\u00b2. GEOS constrained triangulation, preserved holes; valid upward faces, zero detected positive-area overlap (1e-8 m\u00b2 numerical tolerance), area conservation, no unsupported bridging."
     },
     {
       "name": "Bounded deterministic output and tests",
@@ -50,11 +50,11 @@
     }
   ],
   "result": {
-    "summary": "Offline runtime sidecar for tile 7,4: 3 exact BIN/DOITT matches; 376 original supported triangles (254 vertices), 141 flat fallback triangles (141 vertices), 1977.935 m² partition with no detected overlap. Original NAVD88 y and support retained; fallback only uncovered cap. 17,803-byte deterministic output; 10 tests pass; exact four additions only. Renderer integration and visual QA remain primary work.",
+    "summary": "Offline runtime sidecar for tile 7,4: 3 exact BIN/DOITT matches; 376 original supported triangles (254 vertices), 141 flat fallback triangles (141 vertices), 1977.935 m\u00b2 partition with no detected overlap. Original NAVD88 y and support retained; fallback only uncovered cap. 17,803-byte deterministic output; 10 tests pass; exact four additions only. Renderer integration and visual QA remain primary work.",
     "commitSha": "2a65d439b6720e7e2b8628d4cfc1f0e33bb46077",
     "patchRef": null,
-    "mergeSha": null
+    "mergeSha": "2a65d439b6720e7e2b8628d4cfc1f0e33bb46077"
   },
-  "note": "Offline exporter only. Verified isolated branch from pinned base; no runtime edits, production writes, new data or network in generation. Ready for independent primary review.",
-  "updatedAt": "2026-12-26T18:50:02Z"
+  "note": "Primary independently reran all 10 tests on exact inputs, reproduced byte-identical sidecar, and verified all 517 faces, exact support and no area overlap/outside. Offline only, runtime not yet integrated. Exact target fast-forward verified.",
+  "updatedAt": "2026-12-26T19:00:09Z"
 }
