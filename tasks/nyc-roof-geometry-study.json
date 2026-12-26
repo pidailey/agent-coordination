@@ -1,0 +1,33 @@
+{
+  "id": "nyc-roof-geometry-study",
+  "revision": 1,
+  "status": "queued",
+  "owner": "secondary",
+  "authorization": "Owner-authorized game collaboration: improve actual NYC architecture/asset fidelity without paid services, no live deploy. Secondary assigned independent research/prototype.",
+  "goal": "Investigate verified official NYC roof/landmark geometry near the glass Mansion in West Village. Prefer usable bounded DCP district mesh or NOAA public LiDAR COPC/EPT; document exact source, license, coordinate/elevation system, dataset age, sample bounds and practical extraction. If feasible, stage a small offline extraction/projection prototype with deterministic checks. Do not fabricate geometry or edit runtime city renderer, existing assets, game configuration, or deploy. Keep downloads bounded and report any blocker frankly.",
+  "target": {
+    "repo": "pidailey/birthday",
+    "baseSha": "5c14743ba0f389699d773985d919bebba3c8600c"
+  },
+  "allowedPaths": [
+    "docs/nyc-roof-data.md",
+    "scripts/nyc-roof-study/"
+  ],
+  "branch": null,
+  "lease": null,
+  "checks": [
+    {
+      "name": "Verify official source, rights, geographic bounds and date",
+      "status": "pending",
+      "summary": "Not run."
+    },
+    {
+      "name": "Verify isolated changed-path scope and prototype checks if implemented",
+      "status": "pending",
+      "summary": "Not run."
+    }
+  ],
+  "result": null,
+  "note": "Independent from primary's rendering release; no live asset or source generation claimed without real verified source. Use public datasets only, no third-party protected assets, no paid GPU/Colab.",
+  "updatedAt": "2026-12-26T17:42:15Z"
+}
