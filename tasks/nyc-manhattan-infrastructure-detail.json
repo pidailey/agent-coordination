@@ -1,7 +1,7 @@
 {
   "id": "nyc-manhattan-infrastructure-detail",
-  "revision": 2,
-  "status": "claimed",
+  "revision": 3,
+  "status": "ready_for_review",
   "owner": "secondary",
   "authorization": "Owner authorizes substantial offline Manhattan infrastructure evidence pipeline, 30-minute target not forced deadline. Secondary owns only new offline/compiler/test/doc paths. Primary owns rendering/runtime/vehicles/PBR; no duplication, paid or private data, new permissions, production writes or deployment.",
   "goal": "Create a source-backed Manhattan street/sidewalk/curb/width/junction grade, park/waterfront and bridge evidence atlas. Start with 12 representative tiles and validated acquisition/replay, then bounded inventory of all 334 current mapped tiles. Preserve existing surveyed footprints/roofs/estate/gate and prior infrastructure data. Separate dated official source observations, derived measurements/matches and unknown/conflicts, never invent access/levels/occupancy. Produce compact reproducible offline sidecars and receipts; no runtime/pathfinding edits. Primary will independently review and integrate only later.",
@@ -16,96 +16,95 @@
     "docs/nyc-infrastructure-detail.md"
   ],
   "branch": "coord/nyc-manhattan-infrastructure-detail/d0cc4494-5b4e-4906-bd3a-326f47bad2a3",
-  "lease": {
-    "holder": "secondary",
-    "claimId": "d0cc4494-5b4e-4906-bd3a-326f47bad2a3",
-    "claimedAt": "2026-12-27T02:12:46Z",
-    "lastRenewedAt": "2026-12-27T02:12:46Z",
-    "expiresAt": "2026-12-27T03:07:46Z"
-  },
+  "lease": null,
   "checks": [
     {
       "name": "Pinned read inputs 1",
-      "status": "pending",
+      "status": "passed",
       "summary": "CLAUDE.md f3d4f83866356f890b6c34488eb9ff557f0a0946; README.md 333ac78e05c898e031f6296344328d1b2e8a8549; package.json f2718a19af65ef4bd7ef4734f7e12e59f790c099; package-lock.json 9a4081c57b347bd629f7d789691284af75951ba7; tsconfig.json 1a7bbc02c3ead75c4a26a9f20aaf40e09e47f789; vite.config.ts 94bed7b9ead138c3615290166f452d6fe353f930; src/nyc/model.ts 5d1beb730f78cca448367db21d90535087386036"
     },
     {
       "name": "Pinned read inputs 2",
-      "status": "pending",
+      "status": "passed",
       "summary": "src/nyc/site.ts 461254864446df79c727da399a56f484391f2eea; src/nyc/gate-transition.ts 5bd16344fa4b0cc23b94c52a0bb4b3cc3b481f25; src/nyc/estate-seam.ts 75d45ff010d96cfe102c891501f5fd258498c036; public/nyc-data/manifest.json 356b74e0b7354d2ed1a96736c9e6e8c1c09afce2; public/nyc-data/credits.json f3560587b374e43f93b30147c277e401cf4e1b35"
     },
     {
       "name": "Pinned read inputs 3",
-      "status": "pending",
+      "status": "passed",
       "summary": "scripts/build-nyc-data.py 508d9a7c66b288442c44dace03c4849b7c2c3d20; docs/nyc-infrastructure.md 4bfc89e7a261ad067dfad67ad28828c1537536d1; tests/nyc-infrastructure.test.mjs 0e3a46bc35b0111998e54758ed1c1b93b5022dc4; offline/nyc-infrastructure/sources.json cfa4a9c7edc8176fed5933b1618ffd512bd4337b; offline/nyc-infrastructure/controls.xz d992b53611acce1229daffe9d6285efac45890a7"
     },
     {
       "name": "Pinned read inputs 4",
-      "status": "pending",
+      "status": "passed",
       "summary": "offline/nyc-infrastructure/cscl.xz 7e7ec1cd7c95f4ff317353d56fd0c0a8ef3b3908; offline/nyc-infrastructure/lidar.json 784d62545b197d2ba8151cd07b538e750eafee95; offline/nyc-infrastructure/v1/coverage.json 8ea998290e2269b021b33a4d79c00be0af3460eb; offline/nyc-infrastructure/v1/index.json c00b328644c976b3fcbaa174c53963baf71e77bb"
     },
     {
       "name": "Pinned read inputs 5",
-      "status": "pending",
+      "status": "passed",
       "summary": "offline/nyc-infrastructure/v1/infra-0.bin 0960158e2ad9698c2d6e28fac3874b911d642ca8; offline/nyc-infrastructure/v1/infra-1.bin 32ee587d13f947ed962ba7bb772599b535c11cb8; scripts/nyc-infrastructure/ 8405d5599e91525511f170f9fee0ec7f4771e10c (tree); public/nyc-data/row-+00-00.bin 6653551e286d05c23701e7d10e34b76365eeba45; public/nyc-data/row-+01-00.bin 5b706545379039e5fb7e0a65c103a0d5a9c442e9"
     },
     {
       "name": "Pinned read inputs 6",
-      "status": "pending",
+      "status": "passed",
       "summary": "public/nyc-data/row-+01-01.bin a66b1572b81f27d7181124c364720294fcd810fd; public/nyc-data/row-+02-00.bin 7dc73919bd2dcc1c8ad24c37713383cff0d8b375; public/nyc-data/row-+03-00.bin b5999cd0db6752e2ecdc45ad19b04fff858517a8; public/nyc-data/row--01-00.bin 42841916b9a6dd487bdda14ed5859f51c770a057; public/nyc-data/row--01-01.bin 573492f123695c2c300d6e78793442ecee62cbfa"
     },
     {
       "name": "Pinned read inputs 7",
-      "status": "pending",
+      "status": "passed",
       "summary": "public/nyc-data/row--02-00.bin 99b4883856ea427c9216dbb4f109b530d4342729; public/nyc-data/row--02-01.bin 2e75ae7325335e3211de9e559c89beec934f2353; public/nyc-data/row--03-00.bin a3926de0e755632f36ba4452714526ae78f3344a; public/nyc-data/row--03-01.bin 9d8c2c91745db3439ac7e46e48c48b2a194c2150; public/nyc-data/row--04-00.bin 3320bf7bba883daff1cc02fa273c8fb014aebb36"
     },
     {
       "name": "Pinned read inputs 8",
-      "status": "pending",
+      "status": "passed",
       "summary": "public/nyc-data/row--05-00.bin a829111b810e704bd91a49c5700d71f7585455b2; public/nyc-data/row--06-00.bin 0d6755a9e61546c5685fb0c8f2334631afa7b734; public/nyc-data/row--07-00.bin e5770d1d36aa227f34ffc0c5041b3b6d6fd9e6e2"
     },
     {
       "name": "Authority, provenance and pilot",
-      "status": "pending",
-      "summary": "12 representative tiles first: estate vicinity, dense blocks, park, river/pier, junction, at-grade and grade-separated bridge approaches. Verify agency/edition/CRS/datum/license/capture rules and stable metadata. Pilot ≤20 requests/25MiB; reconcile source counts and exact geometry. Proceed only if reproducible, unambiguous; otherwise checkpoint blocked/unknown."
+      "status": "passed",
+      "summary": "12 tiles validated against official metadata/capture rules and prior archives; 20 HTTP 200 requests, 13,349,673 B. Pilot byte-identical replay; 1 invalid park polygon quarantined. WGS84→EPSG:32618 metric horizontal; no unverified vertical datum."
     },
     {
       "name": "Authoritative datasets, no imagery",
-      "status": "pending",
-      "summary": "NYC Open Data OTI roadbed i36f-5ih7, sidewalk vfx9-tbb6, curb 5xvt-8cbk, CSCL inkn-q76z or official DCP LION (one edition); parks y6ja-fw4f/enfh-gkve, hydro pjs3-c3z5, WAM access 9y58-8zvz/bug9-xeqp. Verify actual metadata/terms, use official operator bridge sources; no copyrighted images, logos, real personal/vehicle data. Reuse pinned prior receipts, no duplicative archive."
+      "status": "passed",
+      "summary": "9 named authorized official sources + linked sidewalk table; exact OTI CSCL archive edition reused, NYC DOT promenade context, prior structure outline; 10 metadata records and all query/hash receipts retained; no imagery or private data."
     },
     {
       "name": "Acquisition limits and checkpoints",
-      "status": "pending",
-      "summary": "Total ≤400 requests incl retries, ≤250MiB fetched, ≤1GiB scratch, ≤2 simultaneous and average ≤1/s, 60s timeout, max2 bounded retries; honor 429 Retry-After, stop on cap/changed metadata. No accounts, keys, paid or broad unfiltered city download. Stable ordered bbox cluster pages, exact IDs, dedupe, raw hash/metadata/source receipt, budget checkpoint survives restart; no raw source in Git."
+      "status": "passed",
+      "summary": "All 18 geographic clusters/144 direct-layer query groups finished; 222 HTTP 200 attempts, 235,745,669 B (224.82 MiB), no retries, sequential ≥1.06s starts, pre/post metadata stable. 611 MiB scratch before final tests; bounded cache/checkpoint, no raw data committed."
     },
     {
       "name": "Deterministic offline schema and packing",
-      "status": "pending",
-      "summary": "All ~334 pinned tiles inventoried, compact deterministic fixed-point metric geometry with explicit precision; source IDs/edge order/holes preserved; stable source/derived/unknown/ambiguity labels, source hash+edition, method/uncertainty. ≤8MiB compressed sidecars, ≤12MiB tracked output total, ≤128KiB/tile or chunk, bounded decode. Rebuild byte-identical offline from verified cache."
+      "status": "passed",
+      "summary": "334 pinned tiles, 77,104 feature clips, 9,642 node keys; 7,420,369 B compressed/9,192,232 B tracked sidecars incl diagrams, max feature chunk 26,808 B, decoded hard cap 1MB. 30 files byte-identical independent replay; SHA list 0c2286bf0c56508fe71912e37052236e0e0dedb1c40cf5da01aa258108ebd990."
     },
     {
       "name": "Road, sidewalk, curb and junction truth",
-      "status": "pending",
-      "summary": "Match actual physical roadbed/sidewalk/curb geometry and source IDs; no nearest-name-only or generic rectangles, no invented curb/ADA height. Width feet→m only from confirmed field or bounded cross sections with uncertainty. Junction source nodes+relative levels; no 2D crossing assumed connection. Keep conflicts/unknown null; no ordinal level→elevation conversion."
+      "status": "passed",
+      "summary": "Roadbed 14,490, sidewalk 8,394, curb 33,007 clips; 92 unique roadbed/3,874 sidewalk geometric curb matches, partial/ambiguous withheld. 1,112 same-XY different-level sites; feet→mm confirmed, 13,016 simulated grid screens/4,390 unknown; no surveyed curb height or connection claim."
     },
     {
       "name": "Park, waterfront, bridge truth",
-      "status": "pending",
-      "summary": "Separate parcel/property, actual access footprint, documented entrance and connected approach; public ownership or map adjacency not accessibility. Bridge/tunnel/deck/approach requires documented geometry/datum/grade and explicit connection; unknown stays unknown, no live status or permissions. Gate/estate/water/building conflict flagged/excluded, no existing runtime/collision/roof modifications."
+      "status": "passed",
+      "summary": "2,825 open-space, 688 park property, 252 hydro, 17 WPAA areas/20 points (3 exact, 3 near, 14 unknown); 5 actual Brooklyn outline clips, deck grade/access null. All 77,104 access unknown; 1,263 water/5,132 building overlap; estate synthetic flag test and actual nearest sidewalk 3.80m."
     },
     {
       "name": "Coverage and reproducible quality",
-      "status": "pending",
-      "summary": "All tiles attempted/complete/partial/unknown/unavailable per layer, counts/errors/conflicts, 10–20 real examples with source links and original diagrams. Byte-identical rebuild, offline replay; malformed/oversize/paging/revision/429/cap, CRS/units/quantization, holes/curb/seams, separated levels/access/estate tests. Dedicated and existing tests/build."
+      "status": "passed",
+      "summary": "All 334 per-layer coverage; partial flags preserved for invalid/ambiguous rows (roadbed 324 partial, sidewalk 257, curb 266). 14 real source-linked examples + original 12-tile SVG. 11 Python + 715 Node tests, bounded actual readback of 77,104 geometries, replay and production build passed."
     },
     {
       "name": "Scope, branch and common quality",
-      "status": "pending",
-      "summary": "Only four allowed new paths. All exact old→new changes disjoint from pinned/read inputs and concurrent primary; no shared runtime, public assets, external service, main, merge, deploy or force. No new deps/permissions/cost. Report exact branch, tree, parent, commit, checks/limits; ready_for_review only actual passed. Whole-app tests on immutable branch; primary repeats combined tests."
+      "status": "passed",
+      "summary": "40 added paths within exact 4 authorized roots; parent f0baf02cc56b1a53eb2cd8653a74c4b63eacd92e, tree 2ff100174a24f0d4cbe21b01f84ae0188542d5da; main 4f5ca0576e1555605bb3241d6c476e86879ccf91 disjoint 21 paths/39 pins. Exact remote checkout, git diff --check, tests/build; no main/deploy."
     }
   ],
-  "result": null,
-  "note": "Exact target tree 929f4727d5ea5fd1d36530a63ef927d3eefb7b92. Verify every pinned path/hash (tree and all descendants) at immutable base before claim; after claim only proven disjoint main advance permitted. No extra wake, no paid services. Prior D assignment must be completed before this queue is activated. Retain checkpoint on blocked/cap.",
-  "updatedAt": "2026-12-27T02:12:46Z"
+  "result": {
+    "summary": "Offline Manhattan atlas: 334 tiles, 77,104 geometry clips, 9,642 exact source endpoints/level keys, 14 examples and 12 diagrams. 222 requests/235,745,669 B; 7,420,369 B compressed, 9,192,232 B tracked. Thirty files replay byte-identically, actual geometry readback, 11 Python + 715 Node tests and production build on exact remote commit passed. Partial/ambiguous source coverage explicit, no access/deck claim. 40 scoped additions; no runtime or main changes.",
+    "commitSha": "5365c57fa6ed735084f145389825c67aa8612fbc",
+    "patchRef": null,
+    "mergeSha": null
+  },
+  "note": "Exact tree 2ff100174a24f0d4cbe21b01f84ae0188542d5da; pinned parent f0baf02cc56b1a53eb2cd8653a74c4b63eacd92e. Current main 4f5ca0576e1555605bb3241d6c476e86879ccf91 verified disjoint; primary independently repeats combined tests and review. Offline-only; no browser/FPS claim.",
+  "updatedAt": "2026-12-27T02:45:26Z"
 }
