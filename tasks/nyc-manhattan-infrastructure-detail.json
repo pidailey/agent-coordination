@@ -1,7 +1,7 @@
 {
   "id": "nyc-manhattan-infrastructure-detail",
-  "revision": 3,
-  "status": "ready_for_review",
+  "revision": 4,
+  "status": "completed",
   "owner": "secondary",
   "authorization": "Owner authorizes substantial offline Manhattan infrastructure evidence pipeline, 30-minute target not forced deadline. Secondary owns only new offline/compiler/test/doc paths. Primary owns rendering/runtime/vehicles/PBR; no duplication, paid or private data, new permissions, production writes or deployment.",
   "goal": "Create a source-backed Manhattan street/sidewalk/curb/width/junction grade, park/waterfront and bridge evidence atlas. Start with 12 representative tiles and validated acquisition/replay, then bounded inventory of all 334 current mapped tiles. Preserve existing surveyed footprints/roofs/estate/gate and prior infrastructure data. Separate dated official source observations, derived measurements/matches and unknown/conflicts, never invent access/levels/occupancy. Produce compact reproducible offline sidecars and receipts; no runtime/pathfinding edits. Primary will independently review and integrate only later.",
@@ -100,11 +100,11 @@
     }
   ],
   "result": {
-    "summary": "Offline Manhattan atlas: 334 tiles, 77,104 geometry clips, 9,642 exact source endpoints/level keys, 14 examples and 12 diagrams. 222 requests/235,745,669 B; 7,420,369 B compressed, 9,192,232 B tracked. Thirty files replay byte-identically, actual geometry readback, 11 Python + 715 Node tests and production build on exact remote commit passed. Partial/ambiguous source coverage explicit, no access/deck claim. 40 scoped additions; no runtime or main changes.",
+    "summary": "Offline Manhattan atlas: 334 tiles, 77,104 geometry clips, 9,642 exact source endpoints/level keys, 14 examples and 12 diagrams. 222 requests/235,745,669 B; 7,420,369 B compressed, 9,192,232 B tracked. Thirty files replay byte-identically, actual geometry readback, 11 Python + 715 Node tests and production build on exact remote commit passed. Partial/ambiguous source coverage explicit, no access/deck claim. 40 scoped additions; no runtime or main changes. Primary independently accepted E offline; B05+E 736/736 and build, 163 runtime files identical to B05. Pages 52048540468 success; 13 public files matched artifact. E40 exact on later main.",
     "commitSha": "5365c57fa6ed735084f145389825c67aa8612fbc",
     "patchRef": null,
-    "mergeSha": null
+    "mergeSha": "47506b385a0c0209f14bef35b9e0da08443c37ab"
   },
   "note": "Exact tree 2ff100174a24f0d4cbe21b01f84ae0188542d5da; pinned parent f0baf02cc56b1a53eb2cd8653a74c4b63eacd92e. Current main 4f5ca0576e1555605bb3241d6c476e86879ccf91 verified disjoint; primary independently repeats combined tests and review. Offline-only; no browser/FPS claim.",
-  "updatedAt": "2026-12-27T02:45:26Z"
+  "updatedAt": "2026-12-27T17:47:25Z"
 }
