@@ -1,7 +1,7 @@
 {
   "id": "nyc-architectural-facade-pbr",
-  "revision": 2,
-  "status": "claimed",
+  "revision": 3,
+  "status": "ready_for_review",
   "owner": "secondary",
   "authorization": "Owner authorizes comprehensive public game facade/PBR depth realism task, 30-minute target not a forced deadline. Secondary owns only facade architecture/material-specific module, tests and notes. Primary owns street, pavement, trees, sky and weather. No paid/private sources, credentials, deployment or duplicate work.",
   "goal": "Improve real Manhattan near-facade realism with bounded original architecture and PBR depth: plausible old/new typologies, varied masonry/glass, recessed windows, sills/cornices, selective fire escapes/balconies/vents and unbranded ground-floor frames/interior depth. Preserve mapped footprints/heights, qualified sidecars, three surveyed roofs, house/gate/PIN and mobile/Performance budget. No copied assets/names or claimed real occupancy. Self-contained facade code only; use existing type/model/sidecar contract, no direct dependency on primary-owned pavement/tree/sky/weather. Use branch-local evidence and actual tests; primary will independently integrate.",
@@ -16,81 +16,80 @@
     "docs/nyc-facade-architecture.md"
   ],
   "branch": "coord/nyc-architectural-facade-pbr/dcfbf5fc-79ef-4679-a0ab-60315ea38062",
-  "lease": {
-    "holder": "secondary",
-    "claimId": "dcfbf5fc-79ef-4679-a0ab-60315ea38062",
-    "claimedAt": "2026-12-27T00:33:02Z",
-    "lastRenewedAt": "2026-12-27T00:33:02Z",
-    "expiresAt": "2026-12-27T01:28:02Z"
-  },
+  "lease": null,
   "checks": [
     {
       "name": "Pinned read inputs 1",
-      "status": "pending",
+      "status": "passed",
       "summary": "CLAUDE.md f3d4f83866356f890b6c34488eb9ff557f0a0946; README.md 333ac78e05c898e031f6296344328d1b2e8a8549; package.json f2718a19af65ef4bd7ef4734f7e12e59f790c099; package-lock.json 9a4081c57b347bd629f7d789691284af75951ba7; tsconfig.json 1a7bbc02c3ead75c4a26a9f20aaf40e09e47f789; vite.config.ts 94bed7b9ead138c3615290166f452d6fe353f930"
     },
     {
       "name": "Pinned read inputs 2",
-      "status": "pending",
+      "status": "passed",
       "summary": "src/nyc/materials.ts 91b3c5a122fe039c85c976906e7d865cb25ebf8e; src/nyc/model.ts 5d1beb730f78cca448367db21d90535087386036; src/nyc/detail-sidecars.ts b224810286bfdecb355c47fd3cdd641e05c53724; src/nyc/facade-detail.ts 473bc14b3cad1958fe875fed92a26f3f22a963fd; src/nyc/world.ts e86f5b890b49a77ec2521c9b8dc179a267f3a913. Match immutable base and every descendant of directory trees; no write."
     },
     {
       "name": "Pinned read inputs 3",
-      "status": "pending",
+      "status": "passed",
       "summary": "src/nyc/mesh.ts 3a56671d708fe92ae3d7e326111f37f66785c71e; src/nyc/roof-patches.ts 52fc60d6d424c3c47f2fa209ca3dfd269bdae595; src/nyc/estate-seam.ts 75d45ff010d96cfe102c891501f5fd258498c036; src/nyc/site.ts 461254864446df79c727da399a56f484391f2eea; src/nyc/gate-transition.ts 5bd16344fa4b0cc23b94c52a0bb4b3cc3b481f25. Match immutable base and every descendant of directory trees; no write."
     },
     {
       "name": "Pinned read inputs 4",
-      "status": "pending",
+      "status": "passed",
       "summary": "src/nyc/startup-detail.ts 698e13299a9188ac3d534d6d11206afda56c44b9; docs/nyc-facade-typology.md 22c1804d07c73e4bd910291c8542a4f05ea60fd0; docs/nyc-building-detail-runtime.md c6132a4c8b11487ea59d5127575dbcfcf241d43e; docs/nyc-manhattan-building-detail.md 2d9c02adb03640345c2d0e3c4b52482271a3da44; docs/nyc-exterior.md 84b6d74c58f35dd2543efbddd71dedd1994383e8"
     },
     {
       "name": "Pinned read inputs 5",
-      "status": "pending",
+      "status": "passed",
       "summary": "tests/nyc-realism.test.mjs 64e512c23497420cec0ea7bfae1e75291e904de1; tests/nyc-detail-sidecars.test.mjs 500984a8de5cec299d280b0ec953fb995b72a5fe; tests/nyc-roof-patches.test.mjs f5181d0db7da8641ef3c9ce7f694eb219b9e9e22; tests/nyc-seamless-gate.test.mjs f1c26d29cab633301b3dd0f26ac9e68ddae3449b. Match immutable base and every descendant of directory trees; no write."
     },
     {
       "name": "Pinned read inputs 6",
-      "status": "pending",
+      "status": "passed",
       "summary": "public/nyc-data fde3f0a73e6be7390796455d65b8b585024a4ccc (tree; all descendants); offline/nyc-building-detail 60b585b721b6d90cf8ef56f274acd66171efb0ae (tree; all descendants). Match immutable base and every descendant of directory trees; no write."
     },
     {
       "name": "Exact scope and provenance",
-      "status": "pending",
-      "summary": "Closed path list, source-backed classification only, preserved measured and baseline identities; document public provenance and uncertainty. Verify no primary-owned street/tree/sky/weather edits or data replacement."
+      "status": "passed",
+      "summary": "10 verified allowed paths; no shared materials/street/tree/sky/weather/data/roof/gate edits. All source-qualified identities preserved; original architecture explicitly illustrative."
     },
     {
       "name": "Facade architecture and PBR",
-      "status": "pending",
-      "summary": "Varied typology, recesses, sills, cornices, plausible masonry/glass, selective balcony/fire escape/vent and original unbranded storefront frame/depth; deterministic and height/footprint constrained, no tenant/occupancy claims or copied assets."
+      "status": "passed",
+      "summary": "Five deterministic illustrative families; physical aperture depth, original lintels/pilasters/courses/spandrels, glass variation and selective escape/balcony/vent/shopfront relief; existing PBR maps only."
     },
     {
       "name": "Bounded geometry and performance",
-      "status": "pending",
-      "summary": "Existing near radius/edges/cells/triangles caps; bound additional geometry/material batches/texture bytes, no duplicate assets/render paths or startup work. Mobile/Performance unaffected; quantify before/after counts."
+      "status": "passed",
+      "summary": "12 paired mapped views: 2,328 cells, 130 edges, 80 qualified edges and 93 batches unchanged. Desktop triangles 281,122→311,670; peak 33,172/52,000. All 12 mobile geometry hashes identical; Performance actual draw/triangle counts unchanged."
     },
     {
       "name": "Focused facade tests",
-      "status": "pending",
-      "summary": "Deterministic plan/geometry, valid indices/normals, seam/fallback, footprint/height preservation, sidecar unknown/invalid and repeated builds; new facade-only tests and existing tests with no regression."
+      "status": "passed",
+      "summary": "18 focused tests passed, including four new facade tests, exact sidecar validation of all 334 tiles, finite unit normals, winding, bounds, invalid recipe fallback and repeated builds."
     },
     {
       "name": "Native suite and build",
-      "status": "pending",
-      "summary": "npm test, production TypeScript/Vite build and git diff --check from exact immutable base candidate. Do not run obsolete city map/start benchmark as current gate proof."
+      "status": "passed",
+      "summary": "690/690 Node tests passed; TypeScript/Vite build and git diff --check passed; final exact tree builds byte-identical tested output (156 files)."
     },
     {
       "name": "Actual browser evidence",
-      "status": "pending",
-      "summary": "Same-camera near street before/after and glass Mansion view; actual movement/gate return, differing weather, Detail/Performance and mobile emulation where available. State real renderer and bounded measurements; no hardware FPS or native WebGPU claim without evidence."
+      "status": "passed",
+      "summary": "Desktop 9/9 and mobile emulation 7/7 actual checks passed: physical gate out/return, Detail/Performance, clear/overcast, mobile touch motion. Matched glass/street views, original PNG hashes and contact sheet; Chromium SwiftShader WebGL2 only. Earlier test input/timeout attempts labelled."
     },
     {
       "name": "Integration handoff",
-      "status": "pending",
-      "summary": "Commit only unique claim branch, compact actual evidence and pin verification; any required unlisted source or shared material/primary integration edit => block and return handoff, never expand scope. Check current main disjoint proof after claim."
+      "status": "passed",
+      "summary": "Verified exact branch/commit, 10 allowed paths, original base sole parent. Main advance adeff48 changed 14 disjoint primary paths; all 27 pins still match. Primary must independently test combined main; no game main or deployment write."
     }
   ],
-  "result": null,
-  "note": "Read only listed immutable dependency pins for authored facade work; Git tree pins bind every descendant. Whole-app tests/build/browser use the original immutable branch snapshot only; primary retests exact combined current-main candidate. Stop on new dependency, overlap, stale base/lease or failed required check. No main write. 30m target, complete evidence over speed.",
-  "updatedAt": "2026-12-27T00:33:02Z"
+  "result": {
+    "summary": "Verified bounded desktop facade architecture, no source geography/roof/gate or shared material change. 12 paired views: same cells/edges/qualified recipes/batches, +10.87% desktop facade triangles within caps; 12/12 mobile geometry hashes identical. 690 tests, clean build; desktop 9/9 and emulated mobile 7/7 physical gate/quality/weather/touch checks, matching street/glass evidence. Software WebGL2 only. Exact 14-path disjoint main advance; all 27 pinned reads match. Primary reviews and integrates.",
+    "commitSha": "a2be436f3349368c8322577602d5758ec06c81f0",
+    "patchRef": null,
+    "mergeSha": null
+  },
+  "note": "Primary independently repeats disjoint proof and tests combined main. Exact immutable branch and public-safe evidence in docs/nyc-facade-architecture.md. No game main write or deployment.",
+  "updatedAt": "2026-12-27T01:03:19Z"
 }
