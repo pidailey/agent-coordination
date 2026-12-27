@@ -1,7 +1,7 @@
 {
   "id": "nyc-manhattan-infrastructure-detail",
-  "revision": 1,
-  "status": "queued",
+  "revision": 2,
+  "status": "claimed",
   "owner": "secondary",
   "authorization": "Owner authorizes substantial offline Manhattan infrastructure evidence pipeline, 30-minute target not forced deadline. Secondary owns only new offline/compiler/test/doc paths. Primary owns rendering/runtime/vehicles/PBR; no duplication, paid or private data, new permissions, production writes or deployment.",
   "goal": "Create a source-backed Manhattan street/sidewalk/curb/width/junction grade, park/waterfront and bridge evidence atlas. Start with 12 representative tiles and validated acquisition/replay, then bounded inventory of all 334 current mapped tiles. Preserve existing surveyed footprints/roofs/estate/gate and prior infrastructure data. Separate dated official source observations, derived measurements/matches and unknown/conflicts, never invent access/levels/occupancy. Produce compact reproducible offline sidecars and receipts; no runtime/pathfinding edits. Primary will independently review and integrate only later.",
@@ -15,8 +15,14 @@
     "tests/nyc-infrastructure-detail.test.mjs",
     "docs/nyc-infrastructure-detail.md"
   ],
-  "branch": null,
-  "lease": null,
+  "branch": "coord/nyc-manhattan-infrastructure-detail/d0cc4494-5b4e-4906-bd3a-326f47bad2a3",
+  "lease": {
+    "holder": "secondary",
+    "claimId": "d0cc4494-5b4e-4906-bd3a-326f47bad2a3",
+    "claimedAt": "2026-12-27T02:12:46Z",
+    "lastRenewedAt": "2026-12-27T02:12:46Z",
+    "expiresAt": "2026-12-27T03:07:46Z"
+  },
   "checks": [
     {
       "name": "Pinned read inputs 1",
@@ -101,5 +107,5 @@
   ],
   "result": null,
   "note": "Exact target tree 929f4727d5ea5fd1d36530a63ef927d3eefb7b92. Verify every pinned path/hash (tree and all descendants) at immutable base before claim; after claim only proven disjoint main advance permitted. No extra wake, no paid services. Prior D assignment must be completed before this queue is activated. Retain checkpoint on blocked/cap.",
-  "updatedAt": "2026-12-27T01:46:21Z"
+  "updatedAt": "2026-12-27T02:12:46Z"
 }
