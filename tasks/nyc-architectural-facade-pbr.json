@@ -1,7 +1,7 @@
 {
   "id": "nyc-architectural-facade-pbr",
-  "revision": 1,
-  "status": "queued",
+  "revision": 2,
+  "status": "claimed",
   "owner": "secondary",
   "authorization": "Owner authorizes comprehensive public game facade/PBR depth realism task, 30-minute target not a forced deadline. Secondary owns only facade architecture/material-specific module, tests and notes. Primary owns street, pavement, trees, sky and weather. No paid/private sources, credentials, deployment or duplicate work.",
   "goal": "Improve real Manhattan near-facade realism with bounded original architecture and PBR depth: plausible old/new typologies, varied masonry/glass, recessed windows, sills/cornices, selective fire escapes/balconies/vents and unbranded ground-floor frames/interior depth. Preserve mapped footprints/heights, qualified sidecars, three surveyed roofs, house/gate/PIN and mobile/Performance budget. No copied assets/names or claimed real occupancy. Self-contained facade code only; use existing type/model/sidecar contract, no direct dependency on primary-owned pavement/tree/sky/weather. Use branch-local evidence and actual tests; primary will independently integrate.",
@@ -15,8 +15,14 @@
     "tests/nyc-facade-architecture.test.mjs",
     "docs/nyc-facade-architecture.md"
   ],
-  "branch": null,
-  "lease": null,
+  "branch": "coord/nyc-architectural-facade-pbr/dcfbf5fc-79ef-4679-a0ab-60315ea38062",
+  "lease": {
+    "holder": "secondary",
+    "claimId": "dcfbf5fc-79ef-4679-a0ab-60315ea38062",
+    "claimedAt": "2026-12-27T00:33:02Z",
+    "lastRenewedAt": "2026-12-27T00:33:02Z",
+    "expiresAt": "2026-12-27T01:28:02Z"
+  },
   "checks": [
     {
       "name": "Pinned read inputs 1",
@@ -86,5 +92,5 @@
   ],
   "result": null,
   "note": "Read only listed immutable dependency pins for authored facade work; Git tree pins bind every descendant. Whole-app tests/build/browser use the original immutable branch snapshot only; primary retests exact combined current-main candidate. Stop on new dependency, overlap, stale base/lease or failed required check. No main write. 30m target, complete evidence over speed.",
-  "updatedAt": "2026-12-27T00:29:50Z"
+  "updatedAt": "2026-12-27T00:33:02Z"
 }
