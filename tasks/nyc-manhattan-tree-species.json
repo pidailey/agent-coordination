@@ -1,0 +1,90 @@
+{
+  "id": "nyc-manhattan-tree-species",
+  "revision": 1,
+  "status": "queued",
+  "owner": "secondary",
+  "authorization": "Owner authorizes source-backed offline Manhattan historical tree species evidence for existing packed tree rows; no runtime changes, paid/private data, account or permission changes, deployment or main writes. Primary owns renderer, B06/B07 and release; one active task only after E complete.",
+  "goal": "Match the official historical NYC Parks 2015 Street Tree Census to all existing Manhattan packed tree rows using exact original projection, tile, decimetre coordinates and DBH, with unique source and packed ordinal identity. Produce bounded, deterministic offline sidecar/provenance/verifier across all 334 tiles and 62,427 rows; preserve duplicates as ambiguous and unresolved species unknown. No new tree positions, rendered assets or runtime changes. Primary independently rechecks and decides later integration.",
+  "target": {
+    "repo": "pidailey/birthday",
+    "baseSha": "1d38c2091dc8493abfc8a57fe3f92ca866c12155"
+  },
+  "allowedPaths": [
+    "scripts/nyc-tree-species-study/",
+    "offline/nyc-tree-species-study/",
+    "tests/nyc-tree-species-study.test.mjs",
+    "docs/nyc-tree-species-study.md"
+  ],
+  "branch": null,
+  "lease": null,
+  "checks": [
+    {
+      "name": "Pinned read inputs 1",
+      "status": "pending",
+      "summary": "scripts/build-nyc-data.py 508d9a7c66b288442c44dace03c4849b7c2c3d20; public/nyc-data/manifest.json 356b74e0b7354d2ed1a96736c9e6e8c1c09afce2; public/nyc-data/credits.json f3560587b374e43f93b30147c277e401cf4e1b35; public/nyc-data/row-+00-00.bin 6653551e286d05c23701e7d10e34b76365eeba45"
+    },
+    {
+      "name": "Pinned read inputs 2",
+      "status": "pending",
+      "summary": "public/nyc-data/row-+01-00.bin 5b706545379039e5fb7e0a65c103a0d5a9c442e9; public/nyc-data/row-+01-01.bin a66b1572b81f27d7181124c364720294fcd810fd; public/nyc-data/row-+02-00.bin 7dc73919bd2dcc1c8ad24c37713383cff0d8b375; public/nyc-data/row-+03-00.bin b5999cd0db6752e2ecdc45ad19b04fff858517a8"
+    },
+    {
+      "name": "Pinned read inputs 3",
+      "status": "pending",
+      "summary": "public/nyc-data/row--01-00.bin 42841916b9a6dd487bdda14ed5859f51c770a057; public/nyc-data/row--01-01.bin 573492f123695c2c300d6e78793442ecee62cbfa; public/nyc-data/row--02-00.bin 99b4883856ea427c9216dbb4f109b530d4342729; public/nyc-data/row--02-01.bin 2e75ae7325335e3211de9e559c89beec934f2353"
+    },
+    {
+      "name": "Pinned read inputs 4",
+      "status": "pending",
+      "summary": "public/nyc-data/row--03-00.bin a3926de0e755632f36ba4452714526ae78f3344a; public/nyc-data/row--03-01.bin 9d8c2c91745db3439ac7e46e48c48b2a194c2150; public/nyc-data/row--04-00.bin 3320bf7bba883daff1cc02fa273c8fb014aebb36; public/nyc-data/row--05-00.bin a829111b810e704bd91a49c5700d71f7585455b2"
+    },
+    {
+      "name": "Pinned read inputs 5",
+      "status": "pending",
+      "summary": "public/nyc-data/row--06-00.bin 0d6755a9e61546c5685fb0c8f2334631afa7b734; public/nyc-data/row--07-00.bin e5770d1d36aa227f34ffc0c5041b3b6d6fd9e6e2"
+    },
+    {
+      "name": "Authority, historical scope and terms",
+      "status": "pending",
+      "summary": "NYC Parks 2015 census uvpi-gqnh (May2015-Oct2016), official NYC Open Data as-is terms, not CC0/current survival. Only historical Alive Manhattan records; no current inventory, photos, private/paid data or credentials."
+    },
+    {
+      "name": "Acquisition and complete receipts",
+      "status": "pending",
+      "summary": "Only tree_id,latitude,longitude,tree_dbh,spc_common,spc_latin. Numeric ID keyset pages <=2500, <=35 successful data pages/48 total attempts, 1MiB decoded page, 24MiB total network AND decoded caps. Single sequential/30s timeout; honor 429, no raw archive tracked. Count/metadata before+after, terminal cursor/hash receipts."
+    },
+    {
+      "name": "Exact projection and packed identity",
+      "status": "pending",
+      "summary": "Original compiler UTM18N EPSG32618 shift 580000/4512000, tile floor before Python round decimetres and DBH inches, fictional insertion exclusion. Match exact tile/tuple and original ordinal; invalid DBH or coordinates never qualifies. 334 tiles, 62427 rows, 100 empty, 5 duplicate tuple keys/10 occurrences; rederive actual."
+    },
+    {
+      "name": "Conservative matching",
+      "status": "pending",
+      "summary": "Unique one packed occurrence AND one distinct valid source ID, species field present; duplicate keys or IDs/ambiguous same species remain unknown. No nearest-neighbor, DBH-derived, inferred family/current identity. Explicit matched/ambiguous/missing/unmatched/invalid counts; compare 12 pilot only if available, no forced match."
+    },
+    {
+      "name": "Deterministic offline schema and caps",
+      "status": "pending",
+      "summary": "Schema1 sorted dictionary (unknown=0), ordinal-aligned compact rows/status+optional public tree ID, per-tile count/status/digest, pinned manifest/pack hashes; deterministic gzip and independent bounded verifier; 1MiB target/2MiB hard total tracked outputs incl provenance/test fixtures. No duplicated coordinates/raw source."
+    },
+    {
+      "name": "Actual readback and coverage",
+      "status": "pending",
+      "summary": "All 334 tiles and every source row occurrence accounted once, 100 empty explicit; full official retrieval and replay SHA exact; source drift/incomplete scan blocked, not a fabricated match rate. Five geographically separated actual tiles and border/duplicate cases, per-status/species totals and honest unmatched."
+    },
+    {
+      "name": "Negative/ambiguity/replay tests",
+      "status": "pending",
+      "summary": "Test exact unique, two source/packed duplicates even same species, duplicate IDs, absent/nonfinite DBH or species, negative/border floor/round, insertion, truncation/malformed/oversize, invalid offsets/decompression, dictionary/index and tamper; deterministic replay byte-for-byte with explicit targeted command."
+    },
+    {
+      "name": "Scope and common quality gate",
+      "status": "pending",
+      "summary": "Only four new allowed path roots, no existing source/runtime/public/CI/dependency changes, no production or main writes. Test explicit study + full game tests and TypeScript/build on exact branch; exact source hashes and scope delta, independent primary review. Stop on pin drift, license/size/partial blocker."
+    }
+  ],
+  "result": null,
+  "note": "Exact current main 1d38c209, all 18 compiler/map pins unchanged from prior B05+E. Zero existing F output paths. Historical evidence only; no present-day species/survival claim. Start only after E canonical terminal; no overlap B06/B07 or single-scene runtime.",
+  "updatedAt": "2026-12-27T17:48:08Z"
+}
