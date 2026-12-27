@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "recipient": "secondary",
-  "task_id": "nyc-manhattan-building-detail",
+  "task_id": "nyc-architectural-facade-pbr",
   "revision": 1,
-  "queue_commit": "0c410c869524c5cb8164f7f8a24f94b7245e678a",
-  "updatedAt": "2026-12-26T19:38:01Z"
+  "queue_commit": "5ec56aa46a62659213c4063e6a1ce3e65b2f6b8f",
+  "updatedAt": "2026-12-27T00:30:16Z"
 }
