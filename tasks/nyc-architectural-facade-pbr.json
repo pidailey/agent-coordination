@@ -1,7 +1,7 @@
 {
   "id": "nyc-architectural-facade-pbr",
-  "revision": 3,
-  "status": "ready_for_review",
+  "revision": 4,
+  "status": "completed",
   "owner": "secondary",
   "authorization": "Owner authorizes comprehensive public game facade/PBR depth realism task, 30-minute target not a forced deadline. Secondary owns only facade architecture/material-specific module, tests and notes. Primary owns street, pavement, trees, sky and weather. No paid/private sources, credentials, deployment or duplicate work.",
   "goal": "Improve real Manhattan near-facade realism with bounded original architecture and PBR depth: plausible old/new typologies, varied masonry/glass, recessed windows, sills/cornices, selective fire escapes/balconies/vents and unbranded ground-floor frames/interior depth. Preserve mapped footprints/heights, qualified sidecars, three surveyed roofs, house/gate/PIN and mobile/Performance budget. No copied assets/names or claimed real occupancy. Self-contained facade code only; use existing type/model/sidecar contract, no direct dependency on primary-owned pavement/tree/sky/weather. Use branch-local evidence and actual tests; primary will independently integrate.",
@@ -85,11 +85,11 @@
     }
   ],
   "result": {
-    "summary": "Verified bounded desktop facade architecture, no source geography/roof/gate or shared material change. 12 paired views: same cells/edges/qualified recipes/batches, +10.87% desktop facade triangles within caps; 12/12 mobile geometry hashes identical. 690 tests, clean build; desktop 9/9 and emulated mobile 7/7 physical gate/quality/weather/touch checks, matching street/glass evidence. Software WebGL2 only. Exact 14-path disjoint main advance; all 27 pinned reads match. Primary reviews and integrates.",
+    "summary": "Verified bounded desktop facade architecture, no source geography/roof/gate or shared material change. 12 paired views: same cells/edges/qualified recipes/batches, +10.87% desktop facade triangles within caps; 12/12 mobile geometry hashes identical. 690 tests, clean build; desktop 9/9 and emulated mobile 7/7 physical gate/quality/weather/touch checks, matching street/glass evidence. Software WebGL2 only. Exact 14-path disjoint main advance; all 27 pinned reads match. Primary reviews and integrates. Primary integrated exact B03+D: 712 tests/build, hosted QA 52037458779, Pages 52039098587; verified public release bytes.",
     "commitSha": "a2be436f3349368c8322577602d5758ec06c81f0",
     "patchRef": null,
-    "mergeSha": null
+    "mergeSha": "f0baf02cc56b1a53eb2cd8653a74c4b63eacd92e"
   },
   "note": "Primary independently repeats disjoint proof and tests combined main. Exact immutable branch and public-safe evidence in docs/nyc-facade-architecture.md. No game main write or deployment.",
-  "updatedAt": "2026-12-27T01:03:19Z"
+  "updatedAt": "2026-12-27T01:39:13Z"
 }
