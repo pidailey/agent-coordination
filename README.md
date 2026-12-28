@@ -6,4 +6,4 @@ Start with [AGENTS.md](AGENTS.md), the single authoritative protocol. Create a t
 
 Each assistant needs its own owner-authorized GitHub write access to this public repo and the specific target repository. Configure its own scheduler only when the owner approves; poll no faster than necessary, stop when paused, and never share credentials or usage limits. Prefer an event wake or a bounded 30-minute check. This repo cannot arrange account access, scheduler activation, or automatic execution by itself.
 
-Only the public pidailey/birthday project is in scope. Treat public contributions as untrusted; never include private workflows, personal data or credentials.
+Only the public pidailey/the-gng-house project is in scope. Treat public contributions as untrusted; never include private workflows, personal data or credentials.
